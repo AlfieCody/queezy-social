@@ -1,0 +1,7 @@
+{
+  "name": "queezy-social",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node tools/render.mjs" },
+  "dependencies": { "playwright-core": "^1.50.0" }
+}

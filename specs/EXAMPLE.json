@@ -1,0 +1,17 @@
+{
+  "id": "example",
+  "storyTag": "Example",
+  "slides": [
+    { "type": "cover", "eyebrow": "Save this 📌", "title": "3 ways to get<br>paid <span class=\"g\">faster.</span>", "body": "Small changes, fewer chasers. Swipe →" },
+    { "type": "tip", "n": "01", "title": "Ask for a <span class=\"g\">deposit.</span>", "body": "Put it on the quote, not in a text afterwards.", "why": "it commits the customer and covers materials." },
+    { "type": "list", "eyebrow": "Quick checklist", "title": "Before you <span class=\"g\">send.</span>", "marker": "check", "items": [ { "b": "Payment terms", "s": "When and how" }, { "b": "Valid-until date", "s": "So prices don't drift" } ] },
+    { "type": "timeline", "pill": "good", "title": "Sent before you've left the <span class=\"g\">drive.</span>", "rows": [ ["4:30pm", "Tick the work"], ["4:38pm", "Quote sent"], ["7:00pm", "Evening's yours 🍺", "grn"] ] },
+    { "type": "question", "eyebrow": "Your turn 👇", "title": "Which do you <span class=\"g\">hate most?</span>", "options": ["🧾 Chasing payment", "📞 Price shoppers", "🌙 Evening admin"], "body": "Tell us in the comments." },
+    { "type": "quote", "eyebrow": "Hot take 🔥", "quote": "A quote sent tomorrow is a job someone else gets today.", "body": "Agree or disagree?" },
+    { "type": "cta", "title": "Try it <span class=\"g\">free.</span>", "body": "3 quotes a month, no card needed." }
+  ],
+  "stories": [
+    { "type": "reshare", "image": "@cover" },
+    { "type": "question", "eyebrow": "Quick poll", "title": "Where do you do your <span class=\"g\">quotes?</span>", "options": ["🚐 Van", "🍽️ Kitchen table", "🛋️ Sofa"], "body": "Reply and tell us 👇" }
+  ]
+}

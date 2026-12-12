@@ -1,3 +1,11 @@
-# Queezy social assets
+# Queezy social
 
-Public image hosting for scheduled Queezy Instagram/Facebook posts (fetched by Buffer).
+Content pipeline for Queezy's Instagram (@get_queezy) and Facebook Page, scheduled through Buffer.
+
+- `content-plan/PLAYBOOK.md`: the rules every run follows (facts, guardrails, mix, schedule, Buffer limits).
+- `content-plan/POST-LOG.md`: every post sent or scheduled, plus performance notes.
+- `tools/render.mjs`: renders a post spec (JSON) to on-brand PNGs. `npm install`, then `node tools/render.mjs posts/<date>/<id>.json posts/<date>`.
+- `specs/EXAMPLE.json`: every template in one example.
+- `posts/<date>/`: each batch's specs, captions and images. Buffer fetches the images from this public repo's raw URLs, so **don't put anything private here**.
+
+A weekly scheduled task (Sunday evening) plans, renders, pushes and queues the following week's posts.
