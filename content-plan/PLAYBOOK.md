@@ -42,13 +42,13 @@ Rotate these pillars so no two consecutive posts share one, and promotional post
 
 Every post must:
 - Open slide 1 with a **scroll-stopping hook** (a question, a bold claim, a number, a relatable pain). ≤ 10 words in the headline.
-- End with **one clear engagement CTA** in the caption: a question to answer in the comments, "save this", "send this to a mate who…", or "follow for weekly trade tips". Only product posts end on the App Store CTA slide; others may end on a "Follow @get_queezy for more" text slide instead.
+- End with **one clear engagement CTA** in the caption: a question to answer in the comments, "save this", "send this to a mate who…", or "follow for weekly trade tips". Only product posts end on the App Store CTA slide; others may end on a `follow` slide ("Follow @get_queezy for more") instead.
 - Be **unique**: check content-plan/POST-LOG.md. No repeated topic, hook or headline from the last 30 entries, and don't repeat a carousel structure two posts in a row.
 
 ## 4. Stories
 
 Keep them short. Per week, at most:
-- **1 reshare story per feed post**: a single frame, type `reshare` (shows the post's cover slide with "New post 👀"). Schedule it 30 minutes after the feed post.
+- **1 reshare story per feed post**: a single frame, type `reshare`. It shows the post's cover slide on its own, **no caption or extra text**. Schedule it 30 minutes after the feed post.
 - **1 standalone engagement story** (1–2 frames): a quick question, this-or-that, or a "did you know" about quoting, using `question`, `quote` or `text` templates. Questions should say "Reply and tell us 👇" (Buffer can't add poll stickers).
 
 ## 5. Schedule and Buffer limits
@@ -71,12 +71,40 @@ Keep them short. Per week, at most:
   - Startup: #UKStartup #FounderLife #BuildInPublic
   - Always end with #Queezy
 
-## 7. Design
+## 7. Design: keep the feed varied
 
-- Use `tools/render.mjs` and its templates only (cover, text, tip, list, timeline, notif, question, quote, cta, reshare, html). Don't add phone screenshots or fake app screens.
-- Gradient highlight one or two key words per headline with `<span class="g">…</span>`.
-- The renderer fails on text overflow; shorten copy and re-render until every frame says `ok`.
-- After rendering, **look at every PNG** (open the image) before uploading: check for clipped text, awkward line breaks, orphan words, emoji rendering, and that the swipe/page counter looks right.
+The feed must not look samey. Every post picks its look deliberately:
+
+**Themes** (set `"theme"` in the spec; any slide can override it). All use brand colours only:
+
+| Theme | Look | Good for |
+|---|---|---|
+| `midnight` | Dark purple glow, faint grid (the original look) | Product, founder |
+| `violet` | Bold purple gradient, white text, rings | Hooks, big claims, announcements |
+| `daylight` | Light lavender paper, dark text, dot pattern | Tips, checklists, saveable posts |
+| `sky` | Bright brand-blue gradient, navy text, diagonal lines | Questions, polls, humour |
+| `blueprint` | Navy with blueprint grid lines | Trade spotlights, how-tos, pricing tips |
+| `ink` | Near-black, huge type, big faded logo mark | Hot takes, myth-busting, one-liners |
+
+Rules:
+- **Never use the same theme for two feed posts in a row**, and use at least 3 different themes each week. Check the `Theme` column of POST-LOG.md.
+- **Never use `midnight` more than once a week.** It's the look the account has overused.
+- Within a carousel you may switch theme on one or two slides for emphasis (e.g. a `violet` cover, `daylight` tips, `ink` punchline), but keep it intentional.
+- Stories can use a different theme from their post (`"storyTheme"`).
+
+**Layouts.** Mix these up too, and don't open two posts in a row with the same slide type:
+- `cover`, `text`, `tip`, `list`, `timeline`, `notif`, `question`, `quote`, `cta`, `follow`, `html` (see specs/EXAMPLE.json)
+- `mega`: one giant word or number ("9pm.", "£0", "5 mins") with a line under it. Great scroll-stopper.
+- `phone`: a **real app screenshot** in an iPhone frame. `layout:"side"` (text left, phone right) or `layout:"low"` (title on top, phone rising from the bottom). Add `"tilt":true` sometimes.
+- `doc`: the customer's accept page or the PDF quote as a paper card.
+- `reshare` (stories only).
+
+**Real app screenshots** (made from the app code with demo data; use these and never invent app screens). Reference them as `dark/<name>` or `light/<name>` (light-mode versions exist for everything except `00_welcome`):
+`00_welcome` welcome screen · `01_home` dashboard (counts, active quotes) · `02_quotes` quote list with statuses · `03_calendar` month calendar + upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with cost breakdown · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` trade checklist · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email.
+Customer side: `customer/accept_page` (what the customer sees, with Accept/Decline), `customer/accept_page_full`, `customer/pdf_quote_a4` (the branded PDF).
+Use screenshots in product and soft-product posts mainly (1–2 per carousel), and don't reuse the same screen in consecutive posts. Match light screens with light themes (`daylight`, `sky`) and dark screens with dark themes for the best look. To refresh the screenshots after app changes, see tools/app-screens/README.md.
+
+**Checks.** Gradient-highlight one or two key words per headline with `<span class="g">…</span>`. The renderer fails on text overflow or text colliding with a phone/doc, so shorten the copy and re-render until every frame says `ok`. Then **look at every PNG** before uploading: check for clipped text, awkward line breaks, orphan words, emoji, contrast, and that the swipe/page counter looks right.
 
 ## 8. Files and IDs
 
@@ -84,7 +112,7 @@ Keep them short. Per week, at most:
 - Each run's work goes in `posts/<run-date YYYY-MM-DD>/`: one spec JSON per post (`<id>.json`), `captions.md`, and the rendered PNGs.
 - Image URLs for Buffer: `https://raw.githubusercontent.com/AlfieCody/queezy-social/main/posts/<date>/<file>.png` (push first, then upload with `upload_asset` `url`).
 - Log every scheduled item in POST-LOG.md (newest at the bottom of the table).
-- To reshare a post from an earlier batch (e.g. one queued by hand), make a small spec such as `{"id":"c14-reshare","stories":[{"type":"reshare","image":"posts/2026-12-12/slides/c14_s1.png"}]}` and render it from the repo root.
+- To reshare a post from an earlier batch (e.g. one queued by hand), make a small spec such as `{"id":"c14-reshare","stories":[{"type":"reshare","image":"posts/2026-12-12/slides/c14_s1.png"}]}`.
 
 ## 9. Learning loop
 
