@@ -30,9 +30,14 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-15 19:30 | c13-stories | story 4 | saveable tips | midnight | Does your last quote have all 5? | IG+FB | scheduled |
 | 2026-12-17 19:00 | c14 | carousel 5 | relatable | midnight | Quote in the van, not at the kitchen table | IG+FB | scheduled |
 | 2027-01-02 19:00 | c15 | carousel 5 | seasonal | midnight | New year, less admin (3 resolutions) | IG+FB | scheduled |
+| 2026-12-17 19:30 | c14-reshare | story 1 (reshare) | relatable | midnight | (c14 cover, no caption) | IG+FB | scheduled |
+| 2026-12-19 19:00 | c16 | carousel 6 | conversation | sky (+ink, violet) | A or B? Trade this-or-that, pick a side (brew / job vs day rate / deposit / radio) | IG+FB | scheduled |
+| 2026-12-19 19:30 | c16-reshare | story 1 (reshare) | conversation | sky | (c16 cover, no caption) | IG+FB | scheduled |
 
 Not yet scheduled (assets ready in posts/2026-12-12/stories): c14 story set (4 frames), c15 story set (4 frames). Runs should give c14 and c15 a single `reshare` frame each (no caption), not these sets. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
 
 ## Performance notes
 
 (Each run: add one line on what the recently sent posts did, from Buffer metrics, and what to do more or less of.)
+
+- 2026-12-13: No Instagram posts sent via Buffer in the last 14 days (account restarted 12 Dec), so no metrics yet. Week of 14–20 Dec: c16 added as a non-promo comment-driver in `sky` after two `midnight` soft-promo posts; standalone story skipped because both channels are at the 10-post limit. Next run: compare comments on c13 (tips) vs c16 (this-or-that).
