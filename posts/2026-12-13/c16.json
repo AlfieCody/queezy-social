@@ -1,0 +1,52 @@
+{
+ "id": "c16",
+ "theme": "sky",
+ "storyTheme": "sky",
+ "storyTag": "This or that",
+ "slides": [
+  {
+   "type": "mega",
+   "mega": "A or B?",
+   "title": "Trade this-or-that.<br>Pick a <span class=\"g\">side.</span>",
+   "body": "4 rounds. Swipe, then vote in the comments →"
+  },
+  {
+   "type": "question",
+   "eyebrow": "Round 1 ☕",
+   "title": "The first-visit <span class=\"g\">brew.</span>",
+   "options": ["🅰️ Always say yes to a cuppa", "🅱️ Flask in the van, thanks"],
+   "body": "No wrong answers. Mostly."
+  },
+  {
+   "type": "question",
+   "eyebrow": "Round 2 💷",
+   "title": "Price it per job or per <span class=\"g\">day?</span>",
+   "options": ["🅰️ Fixed price for the job", "🅱️ Day rate, then see"],
+   "body": "Which do your customers prefer?"
+  },
+  {
+   "type": "question",
+   "eyebrow": "Round 3 🧾",
+   "title": "Deposit up front or pay at the <span class=\"g\">end?</span>",
+   "options": ["🅰️ Deposit before I start", "🅱️ All on completion"],
+   "body": "Big debate, this one."
+  },
+  {
+   "type": "question",
+   "theme": "ink",
+   "eyebrow": "Final round 📻",
+   "title": "Radio on site: <span class=\"g\">on or off?</span>",
+   "options": ["🅰️ On. Always.", "🅱️ Off. I need to think."],
+   "body": "Answer like A, B, A, B 👇"
+  },
+  {
+   "type": "follow",
+   "theme": "violet",
+   "title": "Follow for more <span class=\"g\">trade chat.</span>",
+   "body": "Tips, debates and less admin, every week"
+  }
+ ],
+ "stories": [
+  { "type": "reshare", "image": "@cover" }
+ ]
+}
