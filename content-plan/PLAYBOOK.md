@@ -14,6 +14,16 @@ This is the standard every automated run follows. The goal of the account right 
 
 If a claim isn't in this list, don't make it about Queezy.
 
+### The tagline: "Quoting made easy"
+
+This is Queezy's main brand line. It explains the name (Queezy = **qu**oting + **easy**), so use it where someone may be meeting Queezy for the first time. It's a habit to keep in mind, not a stamp for every post.
+
+- **Use it on:** product and founder posts, "what is Queezy" intros, launch or feature announcements, and `cta` slides. On those slides put it in the `title` or `body`, close to the Queezy name, e.g. `"title": "Quoting made <span class=\"g\">easy.</span>"`.
+- **Optional on:** the `follow` slide of a value post, e.g. `"body": "Queezy. Quoting made easy."`
+- **Leave it off:** tips, humour and conversation slides, reshare stories, and any slide where it would compete with the hook. Once per post is enough; don't repeat it in both the slides and the caption.
+- **Wording is fixed:** "Quoting made easy" (a full stop is fine). Don't reword it or swap in another slogan. "Professional quotes in minutes, not hours" is a supporting line, not the tagline.
+- Repeating the tagline doesn't count as a duplicate under the "be unique" rule in section 3. The rest of the post still has to be new.
+
 ## 2. Honesty guardrails (hard rules)
 
 - **No fabricated testimonials, reviews, customer quotes, user counts, ratings or "X trades use Queezy".** Never invent a named customer story.
