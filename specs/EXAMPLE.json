@@ -64,7 +64,7 @@
    "eyebrow": "Step 2",
    "title": "Tick the <span class=\"g\">work.</span>",
    "body": "A checklist for your trade, so nothing gets missed.",
-   "screen": "dark/12_checklist_ticked"
+   "screen": "light/12_checklist_ticked"
   },
   {
    "type": "phone",

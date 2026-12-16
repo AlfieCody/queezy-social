@@ -7,7 +7,7 @@ This is the standard every automated run follows. The goal of the account right 
 - Queezy is an **iPhone app for UK tradespeople** to build and send professional quotes on site. **Live on the iOS App Store. Android is "coming soon".**
 - How it works: pick the rooms/areas the job covers → tick the work from a trade checklist → add labour and materials (markup applied automatically) → send a branded PDF quote by email.
 - After sending: the customer can **accept or decline online**; you can see when they've **opened** it and get a **notification** when they decide. Accepted quotes go into the in-app **calendar**.
-- Every quote includes business details, an itemised breakdown, a reference and valid-until date, payment terms, and an accept button.
+- Every quote includes business details, an itemised breakdown, a reference and valid-until date, payment terms, and an accept button. Customers accept online, so **there is no signature or sign-off line**: never mention or show one.
 - Pricing (per month, change or cancel any time): **Free: 3 quotes**, Tier 1 £8.99: 15 quotes, Tier 2 £14.99: 30 quotes, Tier 3 £19.99: unlimited. No card needed for Free.
 - Website: queezy.co.uk. App Store: https://apps.apple.com/gb/app/queezy-quoting-for-trades/id6812822020
 - Founder: Alfie, who is building Queezy himself. Don't state where he lives.
@@ -109,10 +109,14 @@ Rules:
 - `doc`: the customer's accept page or the PDF quote as a paper card.
 - `reshare` (stories only).
 
-**Real app screenshots** (made from the app code with demo data; use these and never invent app screens). Reference them as `dark/<name>` or `light/<name>` (light-mode versions exist for everything except `00_welcome`):
-`00_welcome` welcome screen · `01_home` dashboard (counts, active quotes) · `02_quotes` quote list with statuses · `03_calendar` month calendar + upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with cost breakdown · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` trade checklist · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email.
-Customer side: `customer/accept_page` (what the customer sees, with Accept/Decline), `customer/accept_page_full`, `customer/pdf_quote_a4` (the branded PDF).
-Use screenshots in product and soft-product posts mainly (1–2 per carousel), and don't reuse the same screen in consecutive posts. Match light screens with light themes (`daylight`, `sky`) and dark screens with dark themes for the best look. To refresh the screenshots after app changes, see tools/app-screens/README.md.
+**Real app screenshots** (made from the app code with demo data, in the new design from December 2026). Every post that shows the app must use these:
+- **Only use images from `assets/screens/`.** Never use phone screenshots (`IMG_05xx`), never crop a screen out of an older post or story, and never invent an app screen. Older renders in `posts/` (including the `posts/2026-12-12/stories/` set, which was never scheduled) show the old design and must not be posted or reshared if they contain an app screen.
+- **Use `light/<name>` by default.** The app now opens in light mode, so light is what people will see when they download it. Light screens work on every theme, dark ones included. Use `dark/<name>` only when the post is about dark mode, or now and then on an `ink` or `midnight` slide for variety.
+- The same names exist in both folders:
+`00_welcome` welcome screen · `01_home` home (value of quotes, next job, active quotes, recent activity) · `02_quotes` quote list with search and statuses · `03_calendar` month calendar + today's and upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with cost breakdown · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` trade checklist · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email · `16_pdf_preview` the finished quote in the app · `17_calendar_day` one day's jobs by the hour.
+- Customer side: `customer/accept_page` (what the customer sees, with Accept/Decline), `customer/accept_page_full`, `customer/pdf_quote_a4` (the branded PDF).
+
+Use screenshots in product and soft-product posts mainly (1–2 per carousel), and don't reuse the same screen in consecutive posts. To refresh the screenshots after app changes, see tools/app-screens/README.md.
 
 **Checks.** Gradient-highlight one or two key words per headline with `<span class="g">…</span>`. The renderer fails on text overflow or text colliding with a phone/doc, so shorten the copy and re-render until every frame says `ok`. Then **look at every PNG** before uploading: check for clipped text, awkward line breaks, orphan words, emoji, contrast, and that the swipe/page counter looks right.
 

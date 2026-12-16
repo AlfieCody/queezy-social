@@ -158,9 +158,9 @@ h1,h2{font-weight:800;color:var(--fg)}
  box-shadow:0 0 0 2px rgba(255,255,255,.10),0 50px 120px rgba(40,20,110,.45),0 20px 50px rgba(0,0,0,.45)}
 .phone .scr{border-radius:57px;overflow:hidden;position:relative}
 .phone img{display:block;width:100%}
-.phone .island{position:absolute;top:16px;left:50%;width:31%;height:34px;margin-left:-15.5%;border-radius:20px;background:#000;z-index:2}
+.phone .island{position:absolute;top:16px;left:50%;width:26%;height:34px;margin-left:-13%;border-radius:20px;background:#000;z-index:2}
 .sbar{display:flex;justify-content:space-between;align-items:center;padding:0 34px 0 50px;font-weight:600;font-size:26px;height:66px}
-.sbi{display:flex;gap:10px;align-items:center}
+.sbi{display:flex;gap:7px;align-items:center}.sbi svg{height:17px;width:auto}
 .phone.tilt{transform:rotate(6deg)}
 .doc{position:absolute;z-index:4;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 40px 100px rgba(20,10,60,.35),0 0 0 1px rgba(0,0,0,.06)}
 .doc img{display:block;width:100%}
@@ -229,7 +229,7 @@ h2{font-size:88px;line-height:1.04;letter-spacing:-2.5px}
 .ptxt h2{font-size:80px}.ptxt .p{font-size:36px}
 .phone{width:620px;left:50%;margin-left:-310px;top:900px;border-radius:92px;padding:18px}
 .phone .scr{border-radius:76px}
-.sbar{height:90px;font-size:34px;padding:0 48px 0 70px}
+.sbar{height:90px;font-size:34px;padding:0 48px 0 70px}.sbi svg{height:24px}
 .phone .island{height:46px;top:22px}
 .phone.low{top:900px}
 .doc{width:760px;left:50%;margin-left:-380px;top:880px;transform:rotate(2deg)}
@@ -245,9 +245,9 @@ const notifBox = (n) => `<div class="notif">${ICON(96)}<div style="flex:1"><div 
 const tail = (s) => `${opt(s.body, (v) => `<div class="p">${v}</div>`)}${opt(s.nudge, (v) => `<div class="nudge">${v}</div>`)}`;
 const cls = (s) => `mid${s.align === 'center' ? ' center' : ''}`;
 const phoneHtml = (screen, extra = '') => {
-  const light = /light\//.test(screen);
+  const light = /light\/|customer\//.test(screen);
   return `<div class="phone ${extra}"><div class="scr"><div class="island"></div>${SB(light ? '#15121F' : '#F4F2FB')
-    .replace('class="sbar"', `class="sbar" style="background:${light ? '#F7F5FC' : '#15121F'};color:${light ? '#15121F' : '#F4F2FB'}"`)}<img src="${imgSrc(screen)}"></div></div>`;
+    .replace('class="sbar"', `class="sbar" style="background:${light ? '#F6F4FB' : '#15121F'};color:${light ? '#15121F' : '#F4F2FB'}"`)}<img src="${imgSrc(screen)}"></div></div>`;
 };
 
 const T = {

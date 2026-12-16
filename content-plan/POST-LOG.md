@@ -34,7 +34,9 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-19 19:00 | c16 | carousel 6 | conversation | sky (+ink, violet) | A or B? Trade this-or-that, pick a side (brew / job vs day rate / deposit / radio) | IG+FB | scheduled |
 | 2026-12-19 19:30 | c16-reshare | story 1 (reshare) | conversation | sky | (c16 cover, no caption) | IG+FB | scheduled |
 
-Not yet scheduled (assets ready in posts/2026-12-12/stories): c14 story set (4 frames), c15 story set (4 frames). Runs should give c14 and c15 a single `reshare` frame each (no caption), not these sets. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
+2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
+
+Don't use the c14 and c15 story sets in posts/2026-12-12/stories: they show the old design. Give c14 and c15 a single `reshare` frame each (no caption) instead. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
 
 ## Performance notes
 

@@ -1,40 +1,55 @@
 shot('01_home')
-tap('Quotes'); shot('02_quotes')
-tap('Calendar'); shot('03_calendar')
-tap('Clients'); shot('04_clients')
-tap('Settings'); shot('05_settings')
-tap('Home'); page.wait_for_timeout(800)
-tap('Consumer unit upgrade'); shot('06_quote_detail')
+tab('Quotes'); shot('02_quotes')
+tab('Calendar'); shot('03_calendar')
+tap('Day'); shot('17_calendar_day')
+tap('Month')
+tab('Clients'); shot('04_clients')
+tab('Settings'); shot('05_settings')
+tab('Quotes')
+tap('Tom Barker'); shot('06_quote_detail')
+tap('View PDF'); page.wait_for_timeout(1500); shot('16_pdf_preview')
 page.go_back(); page.wait_for_timeout(800)
-page.get_by_label('New quote').locator('visible=true').first.click(); shot('07_new_client')
-tap('Sarah Mitchell'); page.wait_for_timeout(600)
-tap("Use client's address"); shot('08_address')
-tap('Next'); page.wait_for_timeout(600)
-tap('Kitchen'); page.wait_for_timeout(300); tap('Bathroom'); page.wait_for_timeout(300); tap('Consumer unit'); shot('09_rooms')
+page.go_back(); page.wait_for_timeout(800)
+tab('Home')
+
+# Build a quote from start to finish
+button('New quote'); shot('07_new_client')
+tap('Sarah Mitchell'); page.wait_for_timeout(700)
+tap('Use client\u2019s address'); shot('08_address')
+tap('Next'); page.wait_for_timeout(700)
+for area in ('Kitchen', 'Bathroom', 'Consumer unit'):
+    button('Add ' + area); page.wait_for_timeout(300)
+shot('09_rooms')
 tap('Next'); page.wait_for_timeout(900); shot('10_checklist_empty')
+
+def top():
+    page.evaluate("() => document.querySelectorAll('*').forEach(e => { if (e.scrollTop) e.scrollTop = 0; })")
+    page.wait_for_timeout(500)
+
+def settle():
+    # Drop the keyboard focus, so no caret shows in the picture.
+    page.evaluate("() => document.activeElement && document.activeElement.blur()")
+    page.wait_for_timeout(400)
+
 def task(name, qty, lab, mat, snap=None):
     tap(name); page.wait_for_timeout(1200)
-    ins = page.locator('input:visible, textarea:visible')
-    for i, v in {1: lab, 2: mat}.items():
-        ins.nth(i).click(); ins.nth(i).fill(''); ins.nth(i).type(str(v), delay=20)
-    page.locator('body').click(position={'x': 300, 'y': 120})
+    for label, v in (('Labour', lab), ('Materials', mat)):
+        page.get_by_label(label, exact=True).locator('visible=true').first.fill(str(v))
     for _ in range(qty - 1):
         page.get_by_label('Increase').locator('visible=true').first.click(); page.wait_for_timeout(120)
-    page.wait_for_timeout(500)
-    if snap:
-        page.evaluate("() => { document.activeElement && document.activeElement.blur(); window.scrollTo(0,0); document.querySelectorAll('*').forEach(e => { if (e.scrollLeft) e.scrollLeft = 0; }); }")
-        shot(snap)
-    tap('Save'); page.wait_for_timeout(1200)
+    settle()
+    if snap: shot(snap)
+    button('Add to quote'); page.wait_for_timeout(1200)
+
 task('Extra sockets & switches', 3, 45, 12, '11_task_detail')
 task('Downlights & light fittings', 8, 25, 14)
 task('Cooker & oven circuit', 1, 120, 65)
-shot('12_checklist_ticked')
-tap('Next room'); page.wait_for_timeout(900)
+top(); shot('12_checklist_ticked')
+tap('Next: Bathroom'); page.wait_for_timeout(900)
 task('Extractor fan install', 1, 90, 55)
-tap('Next room'); page.wait_for_timeout(900)
+tap('Next: Consumer unit'); page.wait_for_timeout(900)
 task('Consumer unit (fuse board) upgrade', 1, 280, 195)
 task('EICR & electrical testing', 1, 150, 0)
-tap('Review quote'); shot('13_review')
-tap('Generate quote'); page.wait_for_timeout(2500); shot('14_quote_ready')
-tap('Send Quote'); page.wait_for_timeout(1500); shot('15_send')
-print(body()[-300:])
+button('Review quote'); shot('13_review')
+button('Generate quote'); page.wait_for_timeout(2500); shot('14_quote_ready')
+button('Send quote'); page.wait_for_timeout(1500); settle(); shot('15_send')
