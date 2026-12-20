@@ -33,6 +33,9 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-17 19:30 | c14-reshare | story 1 (reshare) | relatable | midnight | (c14 cover, no caption) | IG+FB | scheduled |
 | 2026-12-19 19:00 | c16 | carousel 6 | conversation | sky (+ink, violet) | A or B? Trade this-or-that, pick a side (brew / job vs day rate / deposit / radio) | IG+FB | scheduled |
 | 2026-12-19 19:30 | c16-reshare | story 1 (reshare) | conversation | sky | (c16 cover, no caption) | IG+FB | scheduled |
+| 2026-12-22 19:00 | c17 | carousel 7 | saveable tips (seasonal) | daylight (+blueprint, ink) | Downing tools? Do these 5 first (Christmas wind-down checklist) | IG+FB | scheduled |
+| 2026-12-22 19:30 | c17-reshare | story 1 (reshare) | saveable tips | daylight | (c17 cover, no caption) | IG+FB | scheduled |
+| 2026-12-24 12:30 | st1 | story 1 | seasonal / conversation | violet | Merry Christmas from Queezy: when are you back on the tools? | IG+FB | scheduled |
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
@@ -43,3 +46,4 @@ Don't use the c14 and c15 story sets in posts/2026-12-12/stories: they show the 
 (Each run: add one line on what the recently sent posts did, from Buffer metrics, and what to do more or less of.)
 
 - 2026-12-13: No Instagram posts sent via Buffer in the last 14 days (account restarted 12 Dec), so no metrics yet. Week of 14–20 Dec: c16 added as a non-promo comment-driver in `sky` after two `midnight` soft-promo posts; standalone story skipped because both channels are at the 10-post limit. Next run: compare comments on c13 (tips) vs c16 (this-or-that).
+- 2026-12-20: Sent IG feed posts: c13 (tips, midnight) best by far, 66 views, reach 28, 4 likes; c14 (relatable/soft promo) 39 views, reach 10, 2 likes; c16 (this-or-that, sky) 22 views, reach 8, 2 likes. 0 comments, saves, shares or follows on any post; stories reach ~12 each with no replies. Tips are winning on reach, so lean saveable. Week of 21–27 Dec: only Tue 22 is a feed slot (no feed posts 24–26 Dec), so c17 is a seasonal tips carousel plus one Christmas question story (moved from Wed 23 to Thu 24 to double as the Christmas story). c15 (2 Jan) still needs a reshare story; add it next run.
