@@ -1,0 +1,16 @@
+{
+ "id": "st1",
+ "theme": "violet",
+ "storyTheme": "violet",
+ "storyTag": "Merry Christmas",
+ "slides": [],
+ "stories": [
+  {
+   "type": "question",
+   "eyebrow": "Merry Christmas from Queezy 🎄",
+   "title": "When are you back on the <span class=\"g\">tools?</span>",
+   "options": ["🦃 27th, can't sit still", "🥂 After New Year", "🛋️ Ask me in January"],
+   "body": "Reply and tell us 👇"
+  }
+ ]
+}

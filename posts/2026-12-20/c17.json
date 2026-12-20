@@ -1,0 +1,62 @@
+{
+ "id": "c17",
+ "theme": "daylight",
+ "storyTheme": "daylight",
+ "storyTag": "Quote tips",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Save this 📌",
+   "title": "Downing tools?<br>Do these <span class=\"g\">5 first.</span>",
+   "body": "So January doesn't start quiet. Swipe →"
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Nudge your <span class=\"g\">open quotes.</span>",
+   "body": "Anyone still deciding? A friendly message before the break.",
+   "why": "a yes now beats chasing in the January rush."
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Say when you're <span class=\"g\">back.</span>",
+   "body": "Voicemail, email signature, socials. One line each.",
+   "why": "nobody thinks you've gone quiet on them."
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "Mind the <span class=\"g\">valid-until.</span>",
+   "body": "Quotes going out now should cover the holidays.",
+   "why": "prices hold while everyone's off."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "theme": "blueprint",
+   "title": "Look over your <span class=\"g\">prices.</span>",
+   "body": "Materials and rates move. Update them before your first January quote.",
+   "why": "you start the year at the right price."
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Pencil in <span class=\"g\">January.</span>",
+   "body": "Get confirmed jobs in the diary now, dates and all.",
+   "why": "you come back to a plan, not a blank week."
+  },
+  {
+   "type": "follow",
+   "theme": "ink",
+   "title": "Follow for more <span class=\"g\">trade tips.</span>",
+   "body": "Queezy. Quoting made easy."
+  }
+ ],
+ "stories": [
+  {
+   "type": "reshare",
+   "image": "@cover"
+  }
+ ]
+}
