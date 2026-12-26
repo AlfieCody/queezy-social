@@ -2,6 +2,7 @@
 
 Content pipeline for Queezy's Instagram (@get_queezy) and Facebook Page, scheduled through Buffer.
 
+- `CLAUDE.md`: start here if you're making Queezy posts or videos with Claude, on any platform.
 - `content-plan/PLAYBOOK.md`: the rules every run follows (facts, guardrails, mix, schedule, Buffer limits).
 - `content-plan/POST-LOG.md`: every post sent or scheduled, plus performance notes.
 - `tools/render.mjs`: renders a post spec (JSON) to on-brand PNGs. `npm install`, then `node tools/render.mjs posts/<date>/<id>.json posts/<date>`.
