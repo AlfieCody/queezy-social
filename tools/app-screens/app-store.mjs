@@ -10,12 +10,14 @@ const SLIDES = [
   { bg: 'pale', title: 'Tick the<br>work needed', body: 'A checklist for your trade, room by room.', screen: '12_checklist_ticked' },
   { bg: 'pale', title: 'Add your<br>own prices', body: 'Your markup and VAT are worked out for you.', screen: '11_task_detail' },
   { bg: 'purple', title: 'Send a quote<br>that looks the part', body: 'Itemised, with your details at the top.', screen: '16_pdf_preview' },
-  { bg: 'pale', title: 'Customers<br>accept online', body: 'You get a notification when they decide.', screen: 'accept_page', offset: 62, page: '#F4F2FC' },
+  { bg: 'pale', title: 'Customers<br>accept online', body: 'You get a notification when they decide.', screen: 'accept_page_full', scrolled: true, page: '#F4F2FC' },
+  { bg: 'purple', title: 'Know when<br>to follow up', body: 'Gone quiet? Call, text or email in a tap.', screen: '18_follow_up' },
   { bg: 'pale', title: 'Put the job<br>in your calendar', body: 'See your month, week or day.', screen: '03_calendar' },
   { bg: 'purple', title: 'Know where<br>every quote is', body: 'Sent, viewed or accepted, in one list.', screen: '02_quotes' },
 ];
 const BG = { purple: ['#7C4DFF', '#FFFFFF', '#FFFFFF'], pale: ['#E9E2FF', '#1A1526', '#4B4462'] };
 // Sizes inside the phone are the app's own points, times --p.
+// `scrolled`: a page taller than the phone, scrolled to its end.
 const html = (s) => {
   const [bg, ink, mid] = BG[s.bg];
   const src = `data:image/png;base64,${fs.readFileSync(path.join(shots, s.screen + '.png')).toString('base64')}`;
@@ -26,12 +28,13 @@ const html = (s) => {
   .phone{position:absolute;top:632px;left:50%;width:calc(var(--p)*464);height:calc(var(--p)*980);transform:translateX(-50%);border-radius:calc(var(--p)*72);background:#0B0910;box-shadow:inset 0 0 0 3px #4A4558,0 60px 110px -40px rgba(26,21,38,.45)}
   .scr{position:absolute;inset:calc(var(--p)*12);border-radius:calc(var(--p)*60);overflow:hidden;background:${s.page ?? '#F6F4FB'}}
   .scr img{position:absolute;left:0;top:calc(var(--p)*${s.offset ?? 0});width:100%}
+  .view{position:absolute;top:calc(var(--p)*62);left:0;right:0;bottom:0;overflow:hidden} .view img{top:auto;bottom:0}
   .isl{position:absolute;top:calc(var(--p)*14);left:50%;width:calc(var(--p)*124);height:calc(var(--p)*36);transform:translateX(-50%);border-radius:99px;background:#000}
   .t,.i{position:absolute;top:calc(var(--p)*21);height:calc(var(--p)*22);display:flex;align-items:center;color:#1A1526}
   .t{left:calc(var(--p)*58);font-size:calc(var(--p)*17);font-weight:600} .i{right:calc(var(--p)*40);gap:calc(var(--p)*7)} .i svg{height:calc(var(--p)*12.5)}
   .bar{position:absolute;bottom:calc(var(--p)*8);left:50%;width:calc(var(--p)*144);height:calc(var(--p)*5);transform:translateX(-50%);border-radius:9px;background:#1A1526}
   </style><h1>${s.title}</h1><p>${s.body}</p>
-  <div class="phone"><div class="scr"><img src="${src}"><div class="isl"></div><div class="t">9:41</div>
+  <div class="phone"><div class="scr">${s.scrolled ? `<div class="view"><img src="${src}"></div>` : `<img src="${src}">`}<div class="isl"></div><div class="t">9:41</div>
   <div class="i"><svg viewBox="0 0 18 12" fill="currentColor"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg>
   <svg viewBox="0 0 17 12" fill="currentColor"><path d="M8.5 2.3c2.3 0 4.5.9 6.1 2.5.1.1.3.1.4 0l1.2-1.2c.1-.1.1-.3 0-.5a11 11 0 0 0-15.4 0c-.1.2-.1.4 0 .5L2 4.800c.1.1.3.1.4 0a8.800 8.800 0 0 1 6.100-2.500Zm0 3.900c1.300 0 2.500.5 3.400 1.300.1.1.3.1.4 0l1.200-1.200c.1-.1.1-.3 0-.5a7.200 7.200 0 0 0-10 0c-.1.2-.1.4 0 .5l1.200 1.200c.1.1.3.1.4 0 .9-.8 2.100-1.300 3.400-1.300Zm2.300 2.700c.2.1.2.300 0 .400l-2.100 2.100a.3.3 0 0 1-.4 0L6.200 9.300c-.2-.1-.2-.3 0-.4a3.500 3.500 0 0 1 4.600 0Z"/></svg>
   <svg viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="23" height="12" rx="3.800" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2.500" fill="currentColor"/><path d="M25 4.500v4c.8-.3 1.400-1.100 1.400-2s-.6-1.700-1.400-2Z" fill="currentColor" opacity=".5"/></svg></div>
