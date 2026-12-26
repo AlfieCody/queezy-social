@@ -4,15 +4,29 @@ This is the standard every automated run follows. The goal of the account right 
 
 ## 1. What Queezy is (the only facts you may state)
 
-- Queezy is an **iPhone app for UK tradespeople** to build and send professional quotes on site. **Live on the iOS App Store. Android is "coming soon".**
+- Queezy helps **UK tradespeople** build and send professional quotes on site. It's an **iPhone app, live on the App Store**, and it also **works in a browser at app.queezy.co.uk**, on Android phones, laptops and PCs, with the same account. **There is no Android app: never mention or promise one.**
 - How it works: pick the rooms/areas the job covers → tick the work from a trade checklist → add labour and materials (markup applied automatically) → send a branded PDF quote by email.
-- After sending: the customer can **accept or decline online**; you can see when they've **opened** it and get a **notification** when they decide. Accepted quotes go into the in-app **calendar**.
+- After sending: the customer can **accept or decline online**; you can see when they've **opened** it and get a **notification** when they decide. Accepted quotes can be booked into the in-app **calendar**.
 - Every quote includes business details, an itemised breakdown, a reference and valid-until date, payment terms, and an accept button. Customers accept online, so **there is no signature or sign-off line**: never mention or show one.
+- **New in version 1.3.0** (on the web since 26 December 2026; see "Is it on the iPhone yet?" below):
+  - **Time to follow up:** two days after a customer opens a quote without replying (or is sent one and hasn't opened it), Queezy tells you, with Call, Text and Email buttons. The message is written for you and you can edit it. **Nothing is ever sent to the customer automatically: don't say or suggest it is.**
+  - **Navigate:** directions to the job in Apple Maps, Google Maps or Waze.
+  - **Jobs that suit the room:** a kitchen doesn't list a toilet. "Show all jobs" shows the rest.
+  - **Switch trade:** add work from another trade to the same quote, e.g. a plumber adding some decorating. Your own trade stays the default.
+  - **Email when a customer accepts or declines**, as well as the notification.
+  - **No signal?** Finish the quote and add photos. It uploads when you're back online. (Emailing it to the customer needs a connection.)
 - Pricing (per month, change or cancel any time): **Free: 3 quotes**, Tier 1 £8.99: 15 quotes, Tier 2 £14.99: 30 quotes, Tier 3 £19.99: unlimited. No card needed for Free.
 - Website: queezy.co.uk. App Store: https://apps.apple.com/gb/app/queezy-quoting-for-trades/id6812822020
 - Founder: Alfie, who is building Queezy himself. Don't state where he lives.
 
 If a claim isn't in this list, don't make it about Queezy.
+
+### Is it on the iPhone yet?
+
+Apple has to approve each version. **At the start of every run**, look up the live version: `https://itunes.apple.com/lookup?id=6812822020&country=gb` (the `version` field; add `&t=<number>` to avoid an old copy).
+
+- **1.3.0 or higher:** use everything above, and all the screenshots. A post launching the new features is a good product post for that week, if the log doesn't have one yet.
+- **Lower, or you can't check:** leave the 1.3.0 features out, and only use these screenshots, which look the same in both versions: `00`, `02`, `03`, `04`, `07`, `08`, `11`, `13`, `14`, `15`, `16`, `17` and the `customer/` ones.
 
 ### The tagline: "Quoting made easy"
 
@@ -30,7 +44,7 @@ This is Queezy's main brand line. It explains the name (Queezy = **qu**oting + *
 - **No made-up statistics or percentages** ("80% of trades lose jobs…"). Use relatable, clearly-general framing instead ("we've all been there").
 - **No specific tax, VAT, legal or CIS figures/rules stated as fact.** If a topic touches them, say "check gov.uk".
 - Pricing examples for jobs must be obviously illustrative (round numbers, "e.g.").
-- Never claim features that aren't in section 1 (no invoicing, no payments, no Android, no integrations).
+- Never claim features that aren't in section 1 (no invoicing, no taking payments, no Android app, no signatures, no team accounts, no priority support, no integrations).
 - British English. No swearing. Never punch down at customers or other trades; tease the admin, not people.
 
 ## 3. Content mix (per week)
@@ -45,7 +59,7 @@ Rotate these pillars so no two consecutive posts share one, and promotional post
 | Relatable / humour | shares, tags | "Things every sparky hears on a callout", "The 9pm quote, a horror story", "Customer: 'ballpark?'" |
 | Conversation starters | comments | This-or-that, "hot take: agree or disagree?", "What's the worst job you've quoted?" |
 | Trade spotlight series | follows | Rotate trades: electricians, plumbers, gas engineers, carpenters/joiners, builders, decorators, plasterers, tilers, roofers, landscapers, kitchen/bathroom fitters. A tip or checklist written for that trade |
-| Founder / build in public | follows, trust | Why Alfie built it, what's being worked on next (only real, general plans: e.g. Android is coming), lessons from launching |
+| Founder / build in public | follows, trust | Why Alfie built it, what's being worked on next (only things in section 1), lessons from launching |
 | Myth-busting | comments, saves | "Quoting apps are only for big firms" ✕ |
 | Seasonal / timely | reach | New year admin, January quiet period, spring rush, summer holidays, autumn boiler season, Christmas wind-down (light and short) |
 | Product (soft) | downloads | One real feature shown as a solution to a pain, ending with the free tier |
@@ -109,12 +123,12 @@ Rules:
 - `doc`: the customer's accept page or the PDF quote as a paper card.
 - `reshare` (stories only).
 
-**Real app screenshots** (made from the app code with demo data, in the new design from December 2026). Every post that shows the app must use these:
+**Real app screenshots** (made from the app code with demo data, last updated 26 December 2026 for version 1.3.0). Every post that shows the app must use these:
 - **Only use images from `assets/screens/`.** Never use phone screenshots (`IMG_05xx`), never crop a screen out of an older post or story, and never invent an app screen. Older renders in `posts/` (including the `posts/2026-12-12/stories/` set, which was never scheduled) show the old design and must not be posted or reshared if they contain an app screen.
 - **Use `light/<name>` by default.** The app now opens in light mode, so light is what people will see when they download it. Light screens work on every theme, dark ones included. Use `dark/<name>` only when the post is about dark mode, or now and then on an `ink` or `midnight` slide for variety.
 - The same names exist in both folders:
-`00_welcome` welcome screen · `01_home` home (value of quotes, next job, active quotes, recent activity) · `02_quotes` quote list with search and statuses · `03_calendar` month calendar + today's and upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with cost breakdown · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` trade checklist · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email · `16_pdf_preview` the finished quote in the app · `17_calendar_day` one day's jobs by the hour.
-- Customer side: `customer/accept_page` (what the customer sees, with Accept/Decline), `customer/accept_page_full`, `customer/pdf_quote_a4` (the branded PDF).
+`00_welcome` welcome screen · `01_home` home (value of quotes, next job with Navigate, a quote to follow up) · `02_quotes` quote list with search and statuses · `03_calendar` month calendar + today's and upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with its cost and the Call, Text, Email and Navigate buttons · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` checklist of jobs for that room · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email · `16_pdf_preview` the finished quote in the app · `17_calendar_day` one day's jobs by the hour · `18_follow_up` a quote the customer viewed but hasn't answered, with Call, Text and Email · `19_switch_trade` adding jobs from another trade · `20_notifications` choosing what to be told about.
+- Customer side: `customer/accept_page` (the top of what the customer sees), `customer/accept_page_full` (all of it; the Accept button is at the bottom, so it shows in a story but not on a square slide), `customer/pdf_quote_a4` (the branded PDF).
 
 Use screenshots in product and soft-product posts mainly (1–2 per carousel), and don't reuse the same screen in consecutive posts. To refresh the screenshots after app changes, see tools/app-screens/README.md.
 

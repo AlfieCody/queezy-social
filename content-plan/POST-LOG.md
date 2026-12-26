@@ -39,6 +39,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
+2026-12-26: screenshots and facts updated for version 1.3.0 (follow-ups, Navigate, jobs by room, Switch trade) and the web app. c15, already in Buffer for 2 January, was checked and is still right.
+
 Don't use the c14 and c15 story sets in posts/2026-12-12/stories: they show the old design. Give c14 and c15 a single `reshare` frame each (no caption) instead. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
 
 ## Performance notes

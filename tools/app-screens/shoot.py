@@ -42,7 +42,7 @@ def quote(i, client, status, created, addr):
     sub = subtotal(ROOMSETS[i-1]); total = round(sub * 1.2)
     return {"id": QIDS[i-1], "user_id": "u1", "client_id": f"c{i}", "client_name": client, "job_address": addr,
             "rooms": ROOMSETS[i-1], "subtotal": sub, "vat_rate": 20, "vat": total - sub, "total": total, "status": status,
-            "created_at": created, "billing_period": "2027-01"}
+            "created_at": created, "billing_period": "2027-01", "follow_up_due": status == "viewed"}
 QUOTES = [
     quote(1, "Sarah Mitchell", "accepted", ago(hours=3), "14 Elm Road, Wymondham"),
     quote(2, "Tom Barker", "viewed", ago(hours=20), "3 Mill Lane, Dereham"),
@@ -84,7 +84,10 @@ DASH = {"user_name": "Jamie", "logo_url": None,
         "active_quotes": [{"id": q["id"], "title": title(q["rooms"]), "client_name": q["client_name"], "total": q["total"], "status": q["status"]}
                           for q in QUOTES if q["status"] in ACTIVE][:5],
         "activity": [{"id": q["id"], "type": q["status"], "message": SAYS[q["status"]].format(q["client_name"]), "at": q["created_at"]} for q in QUOTES if q["status"] in SAYS][:5],
-        "next_booking": {"id": "b0", "date": BOOKINGS[0]["date"], "title": BOOKINGS[0]["title"]}}
+        "next_booking": {"id": "b0", "date": BOOKINGS[0]["date"], "title": BOOKINGS[0]["title"], "address": QUOTES[3]["job_address"]},
+        # Tom opened his quote but hasn't replied.
+        "follow_ups": [{"id": q["id"], "status": q["status"], "title": title(q["rooms"]), "total": q["total"], "client_name": q["client_name"],
+                        "phone": "07700 900101", "email": "tom@example.com", "customer_link": "https://queezy.co.uk/q/demo"} for q in QUOTES if q["status"] == "viewed"]}
 PLANS = [{"tier": "free", "name": "Free", "quote_limit": 3, "price_pence": 0, "features": ["3 quotes a month"]},
          {"tier": "tier1", "name": "Tier 1", "quote_limit": 15, "price_pence": 899, "features": ["15 quotes a month"]},
          {"tier": "tier2", "name": "Tier 2", "quote_limit": 30, "price_pence": 1499, "features": ["30 quotes a month"]},
@@ -105,6 +108,7 @@ def api(path, method, body=None):
     if method == 'POST' and re.match(r'^/quotes/q\w+/send', p):
         q = dict(QUOTES[0]); q['status'] = 'sent'; return q
     if p in ('/auth/session',): return {"user": USER}
+    if p == '/auth/refresh': return {"access_token": "demo", "user": USER}
     if p == '/me': return USER
     if p == '/dashboard': return DASH
     if p == '/quotes': return QUOTES
@@ -122,7 +126,7 @@ def api(path, method, body=None):
     if p in ('/subscription',): return SUB
     if p == '/subscription/status': return {"subscription": SUB, "tier": "tier2", "status": "active"}
     if p == '/custom-tasks': return []
-    if p == '/notifications/preferences': return {"quote_viewed": True, "quote_accepted": True, "reminders": True}
+    if p == '/notifications/preferences': return {"push_enabled": True, "accepted": True, "viewed": True, "declined": True, "follow_ups": True, "email": True}
     if p == '/referrals/me': return {"code": "JAMIE10", "count": 0}
     if p == '/payments': return []
     return None
@@ -134,8 +138,11 @@ W, H = map(int, os.environ.get('SIZE', '393x852').split('x'))
 TOP, BOTTOM = map(int, os.environ.get('INSETS', '0,34').split(','))
 SCHEME = os.environ.get('SCHEME', 'light')  # the app is light by default
 INIT = f'''window.__insets = {{top: {TOP}, bottom: {BOTTOM}}};
-localStorage.setItem('fs_doc/theme.json', '{{"mode":"{SCHEME}"}}');
-localStorage.setItem('ss_access_token', 'demo'); localStorage.setItem('ss_refresh_token', 'demo');
+localStorage.setItem('queezy.theme', '{{"mode":"{SCHEME}"}}');
+localStorage.setItem('queezy.session', 'demo'); localStorage.setItem('queezy.user', '{json.dumps(USER)}');
+// Notifications are allowed, as on a phone that's set up.
+window.PushManager = window.PushManager || class {{}}; window.Notification = class {{ static permission = 'granted'; }};
+if (!('serviceWorker' in navigator)) Object.defineProperty(navigator, 'serviceWorker', {{value: {{ready: new Promise(() => {{}}), register: async () => {{}}, addEventListener() {{}}, removeEventListener() {{}}}}}});
 (() => {{ const D = Date, off = new D('{NOW.isoformat()}').getTime() - D.now();
   window.Date = class extends D {{ constructor(...a) {{ a.length ? super(...a) : super(D.now() + off); }} static now() {{ return D.now() + off; }} }}; }})();
 '''
@@ -153,7 +160,7 @@ with sync_playwright() as pw:
             if data is None:
                 missing.add(route.request.method + ' ' + path); data = {}
             return route.fulfill(status=200, content_type='application/json', body=json.dumps(data),
-                                 headers={"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"})
+                                 headers={"access-control-allow-origin": "http://app.local", "access-control-allow-credentials": "true", "access-control-allow-headers": route.request.headers.get("access-control-request-headers", "*"), "access-control-allow-methods": "GET,POST,PUT,PATCH,DELETE"})
         if u.startswith('http://app.local'):
             rel = u[len('http://app.local'):].split('?')[0].lstrip('/')
             f = os.path.join(ROOT, rel)

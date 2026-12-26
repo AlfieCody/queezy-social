@@ -7,8 +7,9 @@ Work in a throwaway copy of the app, never in this repo. `$T` below is the full 
 1. Copy or clone the app and install: `npm ci --legacy-peer-deps`
 2. Add web support (not committed to the app): `npm i --no-save --legacy-peer-deps react-dom@19.2.3 react-native-web@0.21.4 "@expo/metro-runtime@~57.0.0"`
 3. Export the web build pointing at a fake API. `web/metro.config.js` swaps the iPhone-only parts (secure storage, files, purchases, web view, date picker, safe areas) for the small stand-ins in `web/`:
-   `EXPO_OFFLINE=1 CI=1 EXPO_PUBLIC_API_URL=http://mock.api EXPO_OVERRIDE_METRO_CONFIG=$T/web/metro.config.js npx expo export --platform web --output-dir /tmp/qweb`
-4. Take the screenshots (Python Playwright). `shoot.py` serves the build, answers every API call with the demo data inside it (fictional "Carter Electrical" and clients, fixed at 9:41 on 12 January 2027) and taps through the app using `final.py`:
+   (`--clear` matters: without it an old build's live server address can be reused, and every screen says it can't load.)
+   `EXPO_OFFLINE=1 CI=1 EXPO_PUBLIC_API_URL=http://mock.api EXPO_OVERRIDE_METRO_CONFIG=$T/web/metro.config.js npx expo export --platform web --clear --output-dir /tmp/qweb`
+4. Take the screenshots (Python Playwright). `shoot.py` serves the build, answers every API call with the demo data inside it (fictional "Carter Electrical" and clients, fixed at 9:41 on 12 January 2027; Tom Barker's quote is the one to follow up) and taps through the app using `final.py`:
    - Light, the default: `SCRIPT=$T/final.py python3 shoot.py /tmp/qweb ../../assets/screens/light`
    - Dark: the same with `SCHEME=dark` and `.../dark`
    - Welcome screen: `INIT_JS="localStorage.clear();" SCRIPT=$T/welcome.py python3 shoot.py /tmp/qweb <folder>`
