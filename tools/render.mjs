@@ -26,10 +26,10 @@ fs.mkdirSync(OUT, { recursive: true });
 
 function findChrome() {
   if (process.env.CHROME) return process.env.CHROME;
-  for (const base of ['/opt/pw-browsers', path.join(process.env.HOME || '', '.cache/ms-playwright')]) {
+  for (const base of ['/opt/pw-browsers', path.join(process.env.HOME || '', '.cache/ms-playwright'), path.join(process.env.HOME || '', 'Library/Caches/ms-playwright')]) {
     if (!fs.existsSync(base)) continue;
     for (const d of fs.readdirSync(base).filter((d) => d.startsWith('chromium')).sort().reverse()) {
-      for (const sub of ['chrome-linux64/chrome', 'chrome-linux/chrome', 'chrome-mac/Chromium.app/Contents/MacOS/Chromium']) {
+      for (const sub of ['chrome-linux64/chrome', 'chrome-linux/chrome', 'chrome-mac/Chromium.app/Contents/MacOS/Chromium', 'chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing']) {
         const p = path.join(base, d, sub);
         if (fs.existsSync(p)) return p;
       }
@@ -277,7 +277,7 @@ const T = {
   doc: (s, m) => `<div class="mid ptxt dtxt${m === 'story' ? ' center' : ''}">${opt(s.eyebrow, (v) => `<div class="eb">${v}</div>`)}<h2>${s.title}</h2>${opt(s.body, (v) => `<div class="p">${v}</div>`)}</div><div class="doc"><img src="${imgSrc(s.doc)}"></div>`,
   cta: (s, m) => `<div class="mid cta">${icon(m === 'story' ? 200 : 168)}<h1>${s.title}</h1>${opt(s.body, (v) => `<div class="p">${v}</div>`)}
     <div><div class="store">${APPLE}<div><div class="t1">Download on the</div><div class="t2">App Store</div></div></div></div>
-    <div class="small">Search <b>"Queezy"</b> on iPhone${m === 'story' ? '<br>' : ' · '}<b>queezy.co.uk</b> · Android coming soon</div></div>`,
+    <div class="small">Search <b>"Queezy"</b> on iPhone${m === 'story' ? '<br>' : ' · '}or use it in your browser at <b>queezy.co.uk</b></div></div>`,
   // "Follow for more" end slide: {title, body}
   follow: (s) => `<div class="mid center">${icon(150)}<h2 style="margin-top:40px">${s.title || 'Follow for more <span class="g">trade tips.</span>'}</h2><div class="p">${s.body || 'New tips every week'}</div><div class="nudge">@get_queezy</div></div>`,
   // Story only: the feed post's cover slide, no caption. {image?: "@cover" | path}
@@ -293,7 +293,7 @@ function frame(mode, s, i, n, tag, theme) {
     : `<div class="hd"><div class="brand">${ICON(64)}Queezy</div>${i === 0 && n > 1 ? `<div class="swipe">Swipe ${ARROW}</div>` : n > 1 ? `<div class="pg">${i + 1} / ${n}</div>` : ''}</div>`;
   if (!T[s.type]) throw new Error(`unknown slide type "${s.type}"`);
   const wm = theme === 'ink' && !bare && s.type !== 'phone' && s.type !== 'doc' ? `<div class="wm">${MARK(story ? 760 : 560, 0.16)}</div>` : '';
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${THEMES}${BASE}${story ? STORY : SQUARE}</style></head>
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&display=block"><style>${THEMES}${BASE}${story ? STORY : SQUARE}</style></head>
   <body><div class="s t-${theme}"><div class="pat"></div>${wm}${head}${T[s.type](s, mode)}</div></body></html>`;
 }
 
@@ -307,6 +307,8 @@ async function run(list, mode) {
     const theme = list[i].theme || (mode === 'story' ? SPEC.storyTheme || SPEC.theme : SPEC.theme) || 'midnight';
     if (!THEME_NAMES.includes(theme)) throw new Error(`unknown theme "${theme}"`);
     await page.setContent(frame(mode, list[i], i, list.length, SPEC.storyTag, theme), { waitUntil: 'load' });
+    // Inter comes from Google Fonts, or from this computer when offline
+    await page.evaluate(() => document.fonts.ready);
     const over = await page.evaluate(() => {
       const mids = [...document.querySelectorAll('.mid')];
       if (mids.some((m) => m.scrollHeight > m.clientHeight + 12 || m.scrollWidth > m.clientWidth + 2)) return true;

@@ -79,7 +79,7 @@ const prog = (i, n) => `<div class="prog">${Array.from({ length: n }, (_, k) => 
 const cta = (title, body) => `<div class="mid cta">${ICON(200).replace('<svg', '<svg class="ic"')}<h1>${title}</h1>
   <div class="p">${body}</div>
   <div><div class="store">${APPLE}<div><div class="t1">Download on the</div><div class="t2">App Store</div></div></div></div>
-  <div class="small">Search <b>"Queezy"</b> on iPhone<br><b>queezy.co.uk</b> · Android coming soon</div></div>`;
+  <div class="small">Search <b>"Queezy"</b> on iPhone<br>or in your browser at <b>queezy.co.uk</b></div></div>`;
 const seePost = `<div class="nudge">👀 Full list on our latest post</div>`;
 
 const SETS = {
