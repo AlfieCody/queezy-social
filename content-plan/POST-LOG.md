@@ -49,3 +49,22 @@ Don't use the c14 and c15 story sets in posts/2026-12-12/stories: they show the 
 
 - 2026-12-13: No Instagram posts sent via Buffer in the last 14 days (account restarted 12 Dec), so no metrics yet. Week of 14–20 Dec: c16 added as a non-promo comment-driver in `sky` after two `midnight` soft-promo posts; standalone story skipped because both channels are at the 10-post limit. Next run: compare comments on c13 (tips) vs c16 (this-or-that).
 - 2026-12-20: Sent IG feed posts: c13 (tips, midnight) best by far, 66 views, reach 28, 4 likes; c14 (relatable/soft promo) 39 views, reach 10, 2 likes; c16 (this-or-that, sky) 22 views, reach 8, 2 likes. 0 comments, saves, shares or follows on any post; stories reach ~12 each with no replies. Tips are winning on reach, so lean saveable. Week of 21–27 Dec: only Tue 22 is a feed slot (no feed posts 24–26 Dec), so c17 is a seasonal tips carousel plus one Christmas question story (moved from Wed 23 to Thu 24 to double as the Christmas story). c15 (2 Jan) still needs a reshare story; add it next run.
+
+## TikTok schedule (added by William's Claude, Queezy project, 27 December 2026)
+
+Added so Instagram, Facebook and TikTok don't repeat each other. These go out on TikTok (`get_queezy`) from William's own Buffer account, so the weekly Instagram and Facebook run won't see them in its queue. They are funny story posts, checked against sections 1 and 2 of the playbook on 27 December 2026: none shows or mentions a 1.3.0 feature. All times are UK.
+
+| Date | Type | Hook / story | Status on 27 Dec |
+|---|---|---|---|
+| 2026-12-23 19:00 | slides 7 | 5 jobs every tradesman should do before Christmas (based on c17) | sent |
+| 2026-12-24 12:30 | video | Still writing quotes at 9pm? | sent |
+| 2026-12-24 19:00 | slides 7 | Five minutes from finishing for Christmas (Dean, heating engineer) | sent |
+| 2026-12-25 11:00 | slides 7 | "No work on Christmas Day" (Trev, builder) | sent |
+| 2026-12-26 19:00 | slides 7 | 20 years a joiner. One flat-pack wardrobe (Jo) | sent |
+| 2026-12-28 19:00 | slides 7 | Kev only said yes to one cup of tea (plumber) | scheduled |
+| 2026-12-30 19:00 | video | "You quoted £400." (Dave) | scheduled |
+| 2027-01-01 19:00 | slides 7 | New Year's resolution: clean the van (Baz, electrician) | scheduled |
+| 2027-01-04 19:00 | slides 7 | The roofer said he'd be there at eight (Tony) | scheduled |
+| 2027-01-08 19:00 | slides 7 | He just wants the walls white (Shaz, decorator) | scheduled |
+| 2027-01-11 19:00 | slides 7 | "Don't mind the dog. He's friendly." (Mick, carpenter) | scheduled |
+| 2027-01-15 19:00 | slides 7 | Linda always measures twice (kitchen fitter) | scheduled |
