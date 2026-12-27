@@ -41,11 +41,11 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-26: screenshots and facts updated for version 1.3.0 (follow-ups, Navigate, jobs by room, Switch trade) and the web app. c15, already in Buffer for 2 January, was checked and is still right.
 
-Don't use the c14 and c15 story sets in posts/2026-12-12/stories: they show the old design. Give c14 and c15 a single `reshare` frame each (no caption) instead. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
+Give c14 and c15 a single `reshare` frame each (no caption) instead. All posts so far used the dark `midnight` look, so the next few posts should use other themes.
 
-## Performance notes
+## What's working
 
-(Each run: add one line on what the recently sent posts did, from Buffer metrics, and what to do more or less of.)
+(Each run: add one line on which kinds of post did best and what to do more or less of. Words only, no numbers: this repo is public.)
 
-- 2026-12-13: No Instagram posts sent via Buffer in the last 14 days (account restarted 12 Dec), so no metrics yet. Week of 14–20 Dec: c16 added as a non-promo comment-driver in `sky` after two `midnight` soft-promo posts; standalone story skipped because both channels are at the 10-post limit. Next run: compare comments on c13 (tips) vs c16 (this-or-that).
-- 2026-12-20: Sent IG feed posts: c13 (tips, midnight) best by far, 66 views, reach 28, 4 likes; c14 (relatable/soft promo) 39 views, reach 10, 2 likes; c16 (this-or-that, sky) 22 views, reach 8, 2 likes. 0 comments, saves, shares or follows on any post; stories reach ~12 each with no replies. Tips are winning on reach, so lean saveable. Week of 21–27 Dec: only Tue 22 is a feed slot (no feed posts 24–26 Dec), so c17 is a seasonal tips carousel plus one Christmas question story (moved from Wed 23 to Thu 24 to double as the Christmas story). c15 (2 Jan) still needs a reshare story; add it next run.
+- 2026-12-13: Nothing to go on yet. Next run: compare c13 (tips) with c16 (this-or-that).
+- 2026-12-20: Tips did best by a clear margin, so lean towards saveable posts. c17 is a seasonal tips carousel, with one Christmas question story on the 24th. c15 (2 Jan) still needs a reshare story; add it next run.

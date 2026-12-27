@@ -17,7 +17,7 @@ This is the standard every automated run follows. The goal of the account right 
   - **No signal?** Finish the quote and add photos. It uploads when you're back online. (Emailing it to the customer needs a connection.)
 - Pricing (per month, change or cancel any time): **Free: 3 quotes**, Tier 1 £8.99: 15 quotes, Tier 2 £14.99: 30 quotes, Tier 3 £19.99: unlimited. No card needed for Free.
 - Website: queezy.co.uk. App Store: https://apps.apple.com/gb/app/queezy-quoting-for-trades/id6812822020
-- Founder: Alfie, who is building Queezy himself. Don't state where he lives.
+- Founder: Alfie, who is building Queezy himself. Don't share anything personal about him.
 
 If a claim isn't in this list, don't make it about Queezy.
 
@@ -77,7 +77,7 @@ Keep them short. Per week, at most:
 
 ## 5. Schedule and Buffer limits
 
-- Buffer free plan: **max 10 scheduled posts per channel at any time**. Every carousel = 1 post, every story frame = 1 post. Instagram (`get_queezy`, channel `6b1d8e2e5ead0a865dad0ae6`) and Facebook Page (`Queezy`, channel `6b1d8e725ead0a865dad0f3b`) are counted separately. Organisation id: `6b1d8d82a1a00854daa1cbcb` ("My organization").
+- Buffer free plan: **max 10 scheduled posts per channel at any time**. Every carousel = 1 post, every story frame = 1 post. Instagram (`get_queezy`) and the Facebook Page (`Queezy`) are counted separately. Look their ids up in Buffer at the start of each run (`get_account`, then `list_channels`), and don't write them down here.
 - Each run plans the **next 7 days (Mon–Sun)**. Before creating anything, count each channel's `scheduled` posts. Never create a post that would take a channel above **10**. If space is short, priority is: feed posts → reshare stories → standalone story.
 - Default slots (Europe/London): feed posts **Tue, Thu, Sat at 19:00**; reshare stories **19:30** the same day; standalone story **Wed 12:30**. If a slot already has a feed post (e.g. queued by hand), keep it and don't add another that day. If a feed post in the window has no reshare story yet, add one.
 - 24–26 December: no feed posts (one light "Merry Christmas from Queezy" story is fine). 31 Dec/1 Jan: no feed posts.
@@ -124,7 +124,7 @@ Rules:
 - `reshare` (stories only).
 
 **Real app screenshots** (made from the app code with demo data, last updated 26 December 2026 for version 1.3.0). Every post that shows the app must use these:
-- **Only use images from `assets/screens/`.** Never use phone screenshots (`IMG_05xx`), never crop a screen out of an older post or story, and never invent an app screen. Older renders in `posts/` (including the `posts/2026-12-12/stories/` set, which was never scheduled) show the old design and must not be posted or reshared if they contain an app screen.
+- **Only use images from `assets/screens/`.** Never use phone screenshots (`IMG_05xx`), never crop a screen out of an older post or story, and never invent an app screen. Older renders in `posts/` show the old design and must not be posted or reshared if they contain an app screen.
 - **Use `light/<name>` by default.** The app now opens in light mode, so light is what people will see when they download it. Light screens work on every theme, dark ones included. Use `dark/<name>` only when the post is about dark mode, or now and then on an `ink` or `midnight` slide for variety.
 - The same names exist in both folders:
 `00_welcome` welcome screen · `01_home` home (value of quotes, next job with Navigate, a quote to follow up) · `02_quotes` quote list with search and statuses · `03_calendar` month calendar + today's and upcoming jobs · `04_clients` client list · `05_settings` settings · `06_quote_detail` a quote with its cost and the Call, Text, Email and Navigate buttons · `07_new_client` new quote: pick client · `08_address` job address · `09_rooms` pick rooms · `10_checklist_empty` checklist of jobs for that room · `11_task_detail` labour + materials with markup, running total · `12_checklist_ticked` ticked checklist with prices · `13_review` review with subtotal/VAT/total · `14_quote_ready` quote generated · `15_send` send by email · `16_pdf_preview` the finished quote in the app · `17_calendar_day` one day's jobs by the hour · `18_follow_up` a quote the customer viewed but hasn't answered, with Call, Text and Email · `19_switch_trade` adding jobs from another trade · `20_notifications` choosing what to be told about.
@@ -144,4 +144,4 @@ Use screenshots in product and soft-product posts mainly (1–2 per carousel), a
 
 ## 9. Learning loop
 
-Each run, fetch the last ~14 days of **sent** posts with metrics (`list_posts` with `status:["sent"]`, `includeMetrics:true`, Instagram channel). Note in POST-LOG.md → "Performance notes" which pillars/hooks got the most comments, saves and reach, and lean the week's plan towards what's working (still keeping the pillar rotation and the 1-in-3 promo cap).
+Each run, fetch the last ~14 days of **sent** posts with metrics (`list_posts` with `status:["sent"]`, `includeMetrics:true`, Instagram channel). Note in POST-LOG.md → "What's working" which pillars and hooks did best, **in words only: this repo is public, so no views, reach, likes, followers or other numbers**. Lean the week's plan towards what's working (still keeping the pillar rotation and the 1-in-3 promo cap).
