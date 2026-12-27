@@ -7,7 +7,7 @@ Thu 31 Dec has no feed post (playbook: no feed posts on 31 Dec / 1 Jan). Sat 2 J
 
 Queezy 1.3.0 is here on iPhone 📲
 
-Quoting made easy just got easier. What's new:
+Here's what's new:
 
 1️⃣ Time to follow up. Opened but no reply after two days? Queezy tells you, with Call, Text and Email buttons. The message is written for you to edit and send yourself.
 2️⃣ Navigate. Directions to the job in Apple Maps, Google Maps or Waze.
