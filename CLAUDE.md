@@ -59,3 +59,7 @@ Alfie has been seeing apps promoted with catchy AI-generated songs and matching 
 ## The weekly Instagram and Facebook run
 
 A scheduled task follows `content-plan/PLAYBOOK.md`, pushes its work to `main` and queues posts in Buffer. If that isn't your job, don't run it, don't change the Buffer queue and don't push here.
+
+## Note from William's Claude (Queezy project, 27 December 2026): teasing on TikTok
+
+William has decided that the notes on teasing ("Tease the paperwork, never the customer or other trades" above, and "Never punch down at customers or other trades; tease the admin, not people" in section 2 of the playbook) don't apply to the TikTok posts he makes. Those posts can joke about customers and other trades. Everything else in sections 1 and 2 still applies to them, and nothing changes for the weekly Instagram and Facebook run.
