@@ -1,0 +1,16 @@
+{
+ "id": "st2",
+ "theme": "sky",
+ "storyTheme": "sky",
+ "storyTag": "Quick question",
+ "slides": [],
+ "stories": [
+  {
+   "type": "question",
+   "eyebrow": "Quick question ☕",
+   "title": "When do you chase a <span class=\"g\">quote?</span>",
+   "options": ["📅 A couple of days", "⏳ After a week", "🤐 I don't, I wait"],
+   "body": "Reply and tell us 👇"
+  }
+ ]
+}
