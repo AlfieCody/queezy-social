@@ -59,6 +59,17 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-28 (added by William's Claude, Queezy project): William's videos v1 (Dave) and v2 (Colin) go on Instagram as Reels, with the AI label on. Files and captions are in `posts/2026-12-28/`. Not on Facebook, as Buffer has no AI label there.
 
+2026-12-28 (added by William's Claude, Queezy project): William's swipe stories now go on the Facebook Page too, from Will's Buffer, with their own Facebook captions (in `posts/2026-12-28/captions.md`). These are extra to the Tue, Thu and Sat posts, so the weekly run should leave them in place, count them towards the limit of 10 and not add reshare stories for them. UK times:
+
+| Date | ID | Channel | Status |
+|---|---|---|---|
+| 2027-01-03 12:30 | c19 (Kev) | FB | scheduled |
+| 2027-01-04 19:00 | c20 (Baz) | FB | scheduled |
+| 2027-01-06 19:00 | c21 (Tony) | FB | scheduled |
+| 2027-01-08 19:00 | c22 (Shaz) | FB | scheduled |
+| 2027-01-11 19:00 | c23 (Mick) | FB | to be queued on Sun 10 Jan |
+| 2027-01-15 19:00 | c24 (Linda) | FB | to be queued on Sun 10 Jan |
+
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
 2026-12-26: screenshots and facts updated for version 1.3.0 (follow-ups, Navigate, jobs by room, Switch trade) and the web app. c15, already in Buffer for 2 January, was checked and is still right.

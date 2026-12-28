@@ -127,3 +127,94 @@ What's the longest you've ever taken to get a quote back to someone? Be honest, 
 Tag the mate who still owes somebody a price from last summer. Follow @get_queezy for more.
 
 #SoleTrader #OnTheTools #TradeLifeUK #TradesmenOfInstagram #TradeAdmin #SmallBusinessUK #TradesmanLife #NorfolkTradesmen #Queezy
+
+## Facebook versions (added 28 Dec 2026 by William's Claude, Queezy project)
+
+Same pictures, on the Facebook Page. The captions are shorter, use fewer hashtags, say "Follow Queezy" instead of the Instagram name, and ask a question instead of asking people to tag a mate, because Facebook says it shows engagement-bait posts to fewer people: https://about.fb.com/news/2017/12/news-feed-fyi-fighting-engagement-bait-on-facebook/
+
+### c19 · Kev · Sun 3 Jan 12:30
+
+Kev only said yes to one cup of tea ☕😂
+
+By quarter past eleven he was on number twenty-three, and he'd already taken the toilet out.
+
+You can't say no though, can you? One turns into two, two turns into a plate of biscuits, and suddenly it's dinner time and the toilet's still in the front garden.
+
+Honest answers only: what's the most brews you've ever been handed on one job? 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #PlumberLife #Queezy
+
+### c20 · Baz · Mon 4 Jan 19:00
+
+New Year's resolution: clean the van 😬
+
+Ten minutes in, Baz found a sandwich from 2019. An hour in, he'd found every tape measure he's ever lost. Three hours in, something blinked.
+
+We've all got a van like this, or we know someone who has.
+
+What's the worst thing you've ever found in yours? 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #SparkyLife #Queezy
+
+### c21 · Tony · Wed 6 Jan 19:00
+
+"I'll be there at eight." 😂
+
+Half eight: just leaving now. Quarter to twelve: stuck in traffic. Twenty past four: two minutes away.
+
+To be fair to Tony, he did turn up at eight. He just never said which one.
+
+What's the best excuse you've ever heard for being late to a job? 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #RooferLife #Queezy
+
+### c22 · Shaz · Fri 8 Jan 19:00
+
+"Just white," he said 🎨😂
+
+Not that white. Not that one either. By day nine, Shaz was on white number forty-six, and the winner turned out to be the bit of wall she hadn't painted yet.
+
+And now he'd like a word about the ceiling.
+
+Decorators, we need to know: which colour do customers change their minds about the most? 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #DecoratorLife #Queezy
+
+### c23 · Mick · Mon 11 Jan 19:00
+
+"Don't mind the dog. He's friendly." 🐶😂
+
+Friendly, yes. Also quicker than Mick, tidier than Mick, and finished the shelves by half three.
+
+She's asked for the dog back next week. Mick starts as his apprentice on Monday, and he's been told to bring his own biscuits.
+
+Who's the best four-legged helper you've ever met on a job? 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #ChippyLife #Queezy
+
+### c24 · Linda · Fri 15 Jan 19:00
+
+Linda always measures twice 📏😂
+
+Measured twice. Cut once. Carried it in without a scratch. Perfect fit.
+
+Wrong house.
+
+Meanwhile, next door, someone is still sitting in a kitchen with no worktop, wondering where she's got to.
+
+Has anyone ever turned up to the wrong address, or is it just Linda? Own up below 👇
+
+Follow Queezy for more like this.
+
+#OnTheTools #KitchenFitter #Queezy
+
