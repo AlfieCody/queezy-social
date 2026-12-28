@@ -1,0 +1,73 @@
+{
+ "id": "c18",
+ "theme": "violet",
+ "storyTheme": "violet",
+ "storyTag": "New on iPhone",
+ "slides": [
+  {
+   "type": "mega",
+   "eyebrow": "New on iPhone 📲",
+   "mega": "1.3.0",
+   "title": "Quoting just got <span class=\"g\">easier.</span>",
+   "body": "What's new in Queezy. Swipe →"
+  },
+  {
+   "type": "phone",
+   "eyebrow": "New · Follow-ups",
+   "title": "Know when to <span class=\"g\">follow up.</span>",
+   "body": "Opened but no reply after two days? Queezy tells you, with Call, Text and Email. The message is written for you to edit and send.",
+   "screen": "light/18_follow_up"
+  },
+  {
+   "type": "phone",
+   "theme": "sky",
+   "eyebrow": "New · Navigate",
+   "title": "Get to the <span class=\"g\">job.</span>",
+   "body": "Directions in Apple Maps, Google Maps or Waze.",
+   "screen": "light/06_quote_detail"
+  },
+  {
+   "type": "phone",
+   "theme": "daylight",
+   "eyebrow": "New · Jobs by room",
+   "title": "Jobs that suit the <span class=\"g\">room.</span>",
+   "body": "A kitchen doesn't list a toilet. \"Show all jobs\" shows the rest.",
+   "screen": "light/10_checklist_empty"
+  },
+  {
+   "type": "phone",
+   "eyebrow": "New · Switch trade",
+   "title": "Doing a bit of <span class=\"g\">everything?</span>",
+   "body": "Add work from another trade to the same quote. Your own trade stays the default.",
+   "screen": "light/19_switch_trade"
+  },
+  {
+   "type": "list",
+   "theme": "blueprint",
+   "eyebrow": "And two more",
+   "title": "Small things, <span class=\"g\">big help.</span>",
+   "marker": "check",
+   "items": [
+    {
+     "b": "An email when they decide",
+     "s": "Accepted or declined, as well as the notification"
+    },
+    {
+     "b": "No signal? Keep quoting",
+     "s": "Quote and photos upload when you're back online"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quoting made <span class=\"g\">easy.</span>",
+   "body": "Update or download free. 3 quotes a month, no card needed."
+  }
+ ],
+ "stories": [
+  {
+   "type": "reshare",
+   "image": "@cover"
+  }
+ ]
+}
