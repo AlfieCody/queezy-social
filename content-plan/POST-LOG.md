@@ -29,19 +29,21 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-15 19:00 | c13 | carousel 8 | saveable tips | midnight | 5 things every quote needs | IG+FB | sent |
 | 2026-12-15 19:30 | c13-stories | story 4 | saveable tips | midnight | Does your last quote have all 5? | IG+FB | sent |
 | 2026-12-17 19:00 | c14 | carousel 5 | relatable | midnight | Quote in the van, not at the kitchen table | IG+FB | sent |
-| 2027-01-02 19:00 | c15 | carousel 5 | seasonal | midnight | New year, less admin (3 resolutions) | IG+FB | FB scheduled · IG needs queuing again |
+| 2027-01-02 19:00 | c15 | carousel 5 | seasonal | midnight | New year, less admin (3 resolutions) | IG+FB | scheduled |
 | 2026-12-17 19:30 | c14-reshare | story 1 (reshare) | relatable | midnight | (c14 cover, no caption) | IG+FB | sent |
 | 2026-12-19 19:00 | c16 | carousel 6 | conversation | sky (+ink, violet) | A or B? Trade this-or-that, pick a side (brew / job vs day rate / deposit / radio) | IG+FB | sent |
 | 2026-12-19 19:30 | c16-reshare | story 1 (reshare) | conversation | sky | (c16 cover, no caption) | IG+FB | sent |
 | 2026-12-22 19:00 | c17 | carousel 7 | saveable tips (seasonal) | daylight (+blueprint, ink) | Downing tools? Do these 5 first (Christmas wind-down checklist) | IG+FB | sent |
 | 2026-12-22 19:30 | c17-reshare | story 1 (reshare) | saveable tips | daylight | (c17 cover, no caption) | IG+FB | sent |
 | 2026-12-24 12:30 | st1 | story 1 | seasonal / conversation | violet | Merry Christmas from Queezy: when are you back on the tools? | IG+FB | sent |
-| 2026-12-29 19:00 | c18 | carousel 7 | product (1.3.0 launch) | violet (+sky, daylight, blueprint) | 1.3.0: Quoting just got easier (follow-ups, Navigate, jobs by room, switch trade, accept/decline email, no signal) | IG+FB | FB scheduled · IG needs queuing again |
-| 2026-12-29 19:30 | c18-reshare | story 1 (reshare) | product | violet | (c18 cover, no caption) | IG+FB | FB scheduled · IG needs queuing again |
-| 2026-12-30 12:30 | st2 | story 1 | conversation | sky | Quick question: when do you chase a quote? | IG+FB | FB scheduled · IG needs queuing again |
-| 2027-01-02 19:30 | c15-reshare | story 1 (reshare) | seasonal | midnight | (c15 cover, no caption) | IG+FB | FB scheduled · IG needs queuing again |
+| 2026-12-29 19:00 | c18 | carousel 7 | product (1.3.0 launch) | violet (+sky, daylight, blueprint) | 1.3.0: Quoting just got easier (follow-ups, Navigate, jobs by room, switch trade, accept/decline email, no signal) | IG+FB | scheduled |
+| 2026-12-29 19:30 | c18-reshare | story 1 (reshare) | product | violet | (c18 cover, no caption) | IG+FB | scheduled |
+| 2026-12-30 12:30 | st2 | story 1 | conversation | sky | Quick question: when do you chase a quote? | IG+FB | scheduled |
+| 2027-01-02 19:30 | c15-reshare | story 1 (reshare) | seasonal | midnight | (c15 cover, no caption) | IG+FB | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
+
+2026-12-28 (added by William's Claude, Queezy project): the five Instagram posts above are now queued in Will's Buffer at the times in the table, so their status is `scheduled`. Facebook's copies are still the ones in Alfie's Buffer.
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
