@@ -89,3 +89,41 @@ Has anyone ever turned up to the wrong address, or is it just Linda? Own up belo
 Tag the mate who's done this. Follow @get_queezy for more.
 
 #KitchenFitter #KitchenFitting #TradesmenOfInstagram #OnTheTools #TradeLifeUK #ChippyLife #TradeHumour #Queezy
+
+# Captions: videos on Instagram as Reels (added 28 Dec 2026 by William's Claude, Queezy project)
+
+William's Higgsfield videos, also on TikTok. The AI label is on. Not for Facebook through Buffer, which has no AI label there.
+
+## v1 · Dave and the £400 quote · Wed 30 Dec 19:00
+
+"You quoted £400." "I said £650." 😬
+
+It's fine, though. Dave's got it written down.
+
+Somewhere. It's not in his pockets. It's not in the glovebox. So it must be in the back of the van, with every other price he's written down since he bought it.
+
+He did find it in the end. He probably wishes he hadn't.
+
+We've all had a price on a scrap of paper that turned up a week too late, or never turned up at all.
+
+So who was right, Dave or the customer? 👇
+
+Send this to the mate whose filing system has four wheels. Follow @get_queezy for more.
+
+#TradesmenOfInstagram #OnTheTools #TradesmanLife #TradeLifeUK #BuilderLife #TradeAdmin #SelfEmployedUK #Queezy
+
+## v2 · Colin and the weekend quote · Mon 4 Jan 19:00
+
+"You'll have the quote by the weekend." 💀
+
+To be fair to Colin, he never said which weekend.
+
+He fell asleep in his beans writing the first one. A goat ate the second. So he took the third one round himself, which is good service, really. He was just a little bit late.
+
+And after all that, the customer's getting two more quotes.
+
+What's the longest you've ever taken to get a quote back to someone? Be honest, we won't tell them 👇
+
+Tag the mate who still owes somebody a price from last summer. Follow @get_queezy for more.
+
+#SoleTrader #OnTheTools #TradeLifeUK #TradesmenOfInstagram #TradeAdmin #SmallBusinessUK #TradesmanLife #NorfolkTradesmen #Queezy

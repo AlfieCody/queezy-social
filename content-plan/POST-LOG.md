@@ -46,6 +46,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-08 19:00 | c22 | carousel 7 | relatable (swipe story) | cartoon | He just wants the walls white (Shaz, decorator) | IG | scheduled |
 | 2027-01-11 19:00 | c23 | carousel 7 | relatable (swipe story) | cartoon | "Don't mind the dog. He's friendly." (Mick, carpenter) | IG | to be queued on Sun 10 Jan |
 | 2027-01-15 19:00 | c24 | carousel 7 | relatable (swipe story) | cartoon | Linda always measures twice (kitchen fitter) | IG | to be queued on Sun 10 Jan |
+| 2026-12-30 19:00 | v1 | video (Reel) | relatable | realistic AI | "You quoted £400." (Dave and his van full of paper) | IG+TikTok | scheduled |
+| 2027-01-04 19:00 | v2 | video (Reel) | relatable | cartoon | "You'll have the quote by the weekend." (Colin, landscaper) | IG (TikTok on 3 Jan 19:00) | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 
@@ -54,6 +56,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 2026-12-28 (added by William's Claude, Queezy project): William's funny TikTok swipe stories now go on Instagram too, as c19 to c24. c23 and c24 wait until 10 January because of Buffer's limit of 10 scheduled posts, and the weekly run should leave their slots free. TikTok posts can go on Instagram, but Instagram posts never go on TikTok.
 
 2026-12-28 (added by William's Claude, Queezy project): the Facebook Page is now in Will's Buffer too. Moving it is likely to have dropped Alfie's queued Facebook posts, so c18, c18-reshare, st2, c15 and c15-reshare are queued for Facebook from Will's Buffer, at the same times. Please don't queue them again anywhere else.
+
+2026-12-28 (added by William's Claude, Queezy project): William's videos v1 (Dave) and v2 (Colin) go on Instagram as Reels, with the AI label on. Files and captions are in `posts/2026-12-28/`. Not on Facebook, as Buffer has no AI label there.
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
