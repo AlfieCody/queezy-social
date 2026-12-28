@@ -6,7 +6,7 @@ For anyone making Queezy posts or videos: Instagram, Facebook, TikTok or anythin
 
 1. **Get the latest copy** (`git pull`, or a fresh clone). The facts and pictures change when the app does.
 2. **Read `content-plan/PLAYBOOK.md` sections 1 and 2.** Section 1 is the full list of what may be said about Queezy. If something isn't there, don't say it. Section 2 is the honesty rules. Both apply on every platform.
-3. **Check which iPhone version is live** (section 1, "Is it on the iPhone yet?"). On 26 December 2026 the App Store had 1.2.0, and 1.3.0 was with Apple for review. Until 1.3.0 is live, leave its features out and use only the pictures that section lists.
+3. **Check which iPhone version is live** (section 1, "Is it on the iPhone yet?"). 1.3.0 has been live since 27 December 2026, so its features and all the pictures can be used.
 
 ## The short version
 
@@ -24,7 +24,7 @@ For anyone making Queezy posts or videos: Instagram, Facebook, TikTok or anythin
 
 ## TikTok and other video
 
-- Sections 3 (ideas and mix) and 6 (captions) are a good starting point. Section 5 (days, times, Buffer) and the slide layouts in section 7 are only for the Instagram and Facebook run.
+- Sections 3 (ideas and mix) and 6 (captions) are a good starting point. Section 10 covers saving videos here and putting them on Instagram as Reels. The slide layouts in section 7 are only for carousels and stories.
 - Check `content-plan/POST-LOG.md` so a video doesn't repeat a recent post word for word.
 - Say "Search Queezy on the App Store", or "queezy.co.uk" for people without an iPhone.
 
@@ -56,6 +56,11 @@ Alfie has been seeing apps promoted with catchy AI-generated songs and matching 
 - **Mark it as promotional.** On TikTok, turn on content disclosure and choose "Your brand" if it's posted from Queezy's own account: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service. From anyone else's account, check which option applies.
 - These rules were looked up on 26 December 2026 and change often. Read the pages again before posting, and check Instagram's, Facebook's and YouTube's own rules if it's going there.
 
-## The weekly Instagram and Facebook run
+## Who does what (from 28 December 2026)
 
-A scheduled task follows `content-plan/PLAYBOOK.md`, pushes its work to `main` and queues posts in Buffer. If that isn't your job, don't run it, don't change the Buffer queue and don't push here.
+- **Will's Claude runs all of Queezy's social posting:** Instagram, Facebook and TikTok, through Will's Buffer. Buffer only lets a channel be in one Buffer account at a time, so don't connect these channels anywhere else: it drops the posts already queued.
+- **The weekly run** (`content-plan/WEEKLY-RUN.md`) is one scheduled task on Will's Claude, Sundays 17:31 UK time. Alfie's copy is switched off. Never have two.
+- **Everything posted is kept in this repo,** videos included: files in `posts/<date>/`, and a line in `content-plan/POST-LOG.md`.
+- **Alfie's Claude** keeps the facts (playbook section 1) and `assets/screens/` up to date when the app changes, and doesn't queue posts.
+- Always `git pull --rebase origin main` before pushing to `main`, add only the files you mean to, and never force-push.
+- If you're anyone else's Claude, read what you need but don't push here or touch Buffer.

@@ -78,8 +78,8 @@ Keep them short. Per week, at most:
 ## 5. Schedule and Buffer limits
 
 - Buffer free plan: **max 10 scheduled posts per channel at any time**. Every carousel = 1 post, every story frame = 1 post. Instagram (`get_queezy`) and the Facebook Page (`Queezy`) are counted separately. Look their ids up in Buffer at the start of each run (`get_account`, then `list_channels`), and don't write them down here.
-- Each run plans the **next 7 days (Mon–Sun)**. Before creating anything, count each channel's `scheduled` posts. Never create a post that would take a channel above **10**. If space is short, priority is: feed posts → reshare stories → standalone story.
-- Default slots (Europe/London): feed posts **Tue, Thu, Sat at 19:00**; reshare stories **19:30** the same day; standalone story **Wed 12:30**. If a slot already has a feed post (e.g. queued by hand), keep it and don't add another that day. If a feed post in the window has no reshare story yet, add one.
+- Each run plans the **next 7 days (Mon–Sun)**. Before creating anything, count each channel's `scheduled` posts. Never create a post that would take a channel above **10**. If space is short, priority is: feed posts → Reels → reshare stories → standalone story.
+- Default slots (Europe/London): feed posts **Tue, Thu, Sat at 19:00**; Reels **Mon, Wed, Fri at 19:00** when there's a video ready (section 10); reshare stories **19:30** the same day; standalone story **Wed 12:30**. If a slot already has a feed post (e.g. queued by hand), keep it and don't add another that day. If a feed post in the window has no reshare story yet, add one.
 - 24–26 December: no feed posts (one light "Merry Christmas from Queezy" story is fine). 31 Dec/1 Jan: no feed posts.
 - Post the same carousel and caption to **both** Instagram and Facebook. Reshare and standalone stories go to both too.
 - `create_post` settings: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` with the correct UK offset (+00:00 in winter, +01:00 in BST). Instagram feed: `metadata.instagram = {type:"post", shouldShareToFeed:true}`; IG story: `{type:"story", shouldShareToFeed:false}`; Facebook feed: `metadata.facebook = {type:"post"}`; FB story: `{type:"story"}`. Stories have no caption text.
@@ -136,7 +136,7 @@ Use screenshots in product and soft-product posts mainly (1–2 per carousel), a
 
 ## 8. Files and IDs
 
-- Feed post IDs continue the sequence `c16`, `c17`, … (check POST-LOG.md for the last one). Standalone story IDs: `st1`, `st2`, ….
+- Feed post IDs continue the sequence `c16`, `c17`, … (check POST-LOG.md for the last one). Standalone story IDs: `st1`, `st2`, …. Video IDs: `v1`, `v2`, ….
 - Each run's work goes in `posts/<run-date YYYY-MM-DD>/`: one spec JSON per post (`<id>.json`), `captions.md`, and the rendered PNGs.
 - Image URLs for Buffer: `https://raw.githubusercontent.com/AlfieCody/queezy-social/main/posts/<date>/<file>.png` (push first, then upload with `upload_asset` `url`).
 - Log every scheduled item in POST-LOG.md (newest at the bottom of the table).
@@ -145,3 +145,16 @@ Use screenshots in product and soft-product posts mainly (1–2 per carousel), a
 ## 9. Learning loop
 
 Each run, fetch the last ~14 days of **sent** posts with metrics (`list_posts` with `status:["sent"]`, `includeMetrics:true`, Instagram channel). Note in POST-LOG.md → "What's working" which pillars and hooks did best, **in words only: this repo is public, so no views, reach, likes, followers or other numbers**. Lean the week's plan towards what's working (still keeping the pillar rotation and the 1-in-3 promo cap).
+
+## 10. Videos: TikTok and Instagram Reels
+
+Will makes these with Higgsfield. The same video can go on TikTok and on Instagram as a Reel.
+
+- **Keep every posted video here:** `posts/<date>/v<number>.mp4`, with its caption in that folder's `captions.md`, and a line in POST-LOG.md with type `video` and the channels it went on. Only finished videos, ideally under 50 MB (GitHub refuses files over 100 MB, and everything pushed stays in the history). Nothing private, because the repo is public.
+- **Use the original file for Instagram,** not one downloaded from TikTok, which carries TikTok's watermark. Vertical, 9:16.
+- **Sections 1 and 2 apply to every word,** spoken or on screen, and app screens must be the real ones from `assets/screens/`.
+- **Instagram:** at most 3 Reels a week, on days without a carousel. Use a caption in the style of section 6, not the TikTok one word for word. In Buffer: `metadata.instagram = {type:"reel", shouldShareToFeed:true, isAiGenerated:true}`.
+- **TikTok:** in Buffer, `metadata.tiktok = {isAiGenerated:true, isBrandOrganic:true}` when it's Queezy's own account.
+- **AI label:** always on for Higgsfield videos. Instagram requires it for realistic AI video and sound, and limits the reach of posts without it: https://help.instagram.com/761121959519495. Buffer has no AI setting for Facebook, so don't send realistic AI videos there through Buffer.
+- **Music:** only use music the tool or platform allows for business use. A sound from TikTok's library isn't cleared for Instagram.
+- Videos count towards the 1-in-3 limit on promotional posts and towards "be unique". A video and a carousel in the same week shouldn't share a hook.
