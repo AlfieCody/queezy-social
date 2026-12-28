@@ -53,6 +53,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-28 (added by William's Claude, Queezy project): William's funny TikTok swipe stories now go on Instagram too, as c19 to c24. c23 and c24 wait until 10 January because of Buffer's limit of 10 scheduled posts, and the weekly run should leave their slots free. TikTok posts can go on Instagram, but Instagram posts never go on TikTok.
 
+2026-12-28 (added by William's Claude, Queezy project): the Facebook Page is now in Will's Buffer too. Moving it is likely to have dropped Alfie's queued Facebook posts, so c18, c18-reshare, st2, c15 and c15-reshare are queued for Facebook from Will's Buffer, at the same times. Please don't queue them again anywhere else.
+
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
 2026-12-26: screenshots and facts updated for version 1.3.0 (follow-ups, Navigate, jobs by room, Switch trade) and the web app. c15, already in Buffer for 2 January, was checked and is still right.
