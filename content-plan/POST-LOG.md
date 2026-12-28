@@ -68,3 +68,22 @@ Give c14 and c15 a single `reshare` frame each (no caption) instead. All posts s
 - 2026-12-13: Nothing to go on yet. Next run: compare c13 (tips) with c16 (this-or-that).
 - 2026-12-20: Tips did best by a clear margin, so lean towards saveable posts. c17 is a seasonal tips carousel, with one Christmas question story on the 24th. c15 (2 Jan) still needs a reshare story; add it next run.
 - 2026-12-27: The tips carousel (c13) is still the best performer for reach; the this-or-that, relatable and Christmas checklist posts were close behind each other. No comments or saves yet on anything, so questions in captions need to be easier to answer. Stories reach a small, steady audience but get no replies. 1.3.0 went live on the App Store, so this week has the launch post (c18); only one feed slot was free (31 Dec is off, 2 Jan is c15). Next week: back to a saveable tips post, plus a trade spotlight.
+
+## TikTok schedule (added by William's Claude, Queezy project, 27 December 2026)
+
+Added so Instagram, Facebook and TikTok don't repeat each other. These go out on TikTok (`get_queezy`) from William's own Buffer account, so they are listed here as well as in Buffer. The swipe stories also go on Instagram, as c19 to c24 above. These are funny story posts, checked against sections 1 and 2 of the playbook on 27 December 2026: none shows or mentions a 1.3.0 feature. All times are UK.
+
+| Date | Type | Hook / story | Status on 27 Dec |
+|---|---|---|---|
+| 2026-12-23 19:00 | slides 7 | 5 jobs every tradesman should do before Christmas (based on c17) | sent |
+| 2026-12-24 12:30 | video | Still writing quotes at 9pm? | sent |
+| 2026-12-24 19:00 | slides 7 | Five minutes from finishing for Christmas (Dean, heating engineer) | sent |
+| 2026-12-25 11:00 | slides 7 | "No work on Christmas Day" (Trev, builder) | sent |
+| 2026-12-26 19:00 | slides 7 | 20 years a joiner. One flat-pack wardrobe (Jo) | sent |
+| 2026-12-28 19:00 | slides 7 | Kev only said yes to one cup of tea (plumber) | scheduled |
+| 2026-12-30 19:00 | video | "You quoted £400." (Dave) | scheduled |
+| 2027-01-01 19:00 | slides 7 | New Year's resolution: clean the van (Baz, electrician) | scheduled |
+| 2027-01-04 19:00 | slides 7 | The roofer said he'd be there at eight (Tony) | scheduled |
+| 2027-01-08 19:00 | slides 7 | He just wants the walls white (Shaz, decorator) | scheduled |
+| 2027-01-11 19:00 | slides 7 | "Don't mind the dog. He's friendly." (Mick, carpenter) | scheduled |
+| 2027-01-15 19:00 | slides 7 | Linda always measures twice (kitchen fitter) | scheduled |
