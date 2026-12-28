@@ -6,9 +6,9 @@ William's funny swipe stories from TikTok, resized for Instagram (1080 x 1350). 
 
 Kev only said yes to one cup of tea ☕😂
 
-That was at half nine. By quarter past eleven he was on number twenty-three, and he'd already taken the toilet out.
+That was first thing. By quarter past eleven he was on number twenty-three, and he'd already taken the toilet out.
 
-You can't say no though, can you? One turns into two, two turns into a plate of biscuits, and suddenly it's dinner time and the bathroom's still in the front garden.
+You can't say no though, can you? One turns into two, two turns into a plate of biscuits, and suddenly it's dinner time and the toilet's still in the front garden.
 
 So, honest answers only: what's the most brews you've ever been handed on one job? 👇
 

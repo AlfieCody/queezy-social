@@ -40,10 +40,18 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-29 19:30 | c18-reshare | story 1 (reshare) | product | violet | (c18 cover, no caption) | IG+FB | scheduled |
 | 2026-12-30 12:30 | st2 | story 1 | conversation | sky | Quick question: when do you chase a quote? | IG+FB | scheduled |
 | 2027-01-02 19:30 | c15-reshare | story 1 (reshare) | seasonal | midnight | (c15 cover, no caption) | IG+FB | scheduled |
+| 2026-12-28 19:00 | c19 | carousel 7 | relatable (swipe story) | cartoon | Kev only said yes to one cup of tea (plumber) | IG | scheduled |
+| 2027-01-03 19:00 | c20 | carousel 7 | relatable (swipe story) | cartoon | New Year's resolution: clean the van (Baz, electrician) | IG | scheduled |
+| 2027-01-06 19:00 | c21 | carousel 7 | relatable (swipe story) | cartoon | The roofer said he'd be there at eight (Tony) | IG | scheduled |
+| 2027-01-08 19:00 | c22 | carousel 7 | relatable (swipe story) | cartoon | He just wants the walls white (Shaz, decorator) | IG | scheduled |
+| 2027-01-11 19:00 | c23 | carousel 7 | relatable (swipe story) | cartoon | "Don't mind the dog. He's friendly." (Mick, carpenter) | IG | to be queued on Sun 10 Jan |
+| 2027-01-15 19:00 | c24 | carousel 7 | relatable (swipe story) | cartoon | Linda always measures twice (kitchen fitter) | IG | to be queued on Sun 10 Jan |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 
 2026-12-28 (added by William's Claude, Queezy project): the five Instagram posts above are now queued in Will's Buffer at the times in the table, so their status is `scheduled`. Facebook's copies are still the ones in Alfie's Buffer.
+
+2026-12-28 (added by William's Claude, Queezy project): William's funny TikTok swipe stories now go on Instagram too, as c19 to c24. c23 and c24 wait until 10 January because of Buffer's limit of 10 scheduled posts, and the weekly run should leave their slots free. TikTok posts can go on Instagram, but Instagram posts never go on TikTok.
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 
