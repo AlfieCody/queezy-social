@@ -47,7 +47,7 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-11 19:00 | c23 | carousel 7 | relatable (swipe story) | cartoon | "Don't mind the dog. He's friendly." (Mick, carpenter) | IG | to be queued on Sun 10 Jan |
 | 2027-01-15 19:00 | c24 | carousel 7 | relatable (swipe story) | cartoon | Linda always measures twice (kitchen fitter) | IG | to be queued on Sun 10 Jan |
 | 2026-12-30 19:00 | v1 | video (Reel) | relatable | realistic AI | "You quoted £400." (Dave and his van full of paper) | IG+TikTok | scheduled |
-| 2027-01-04 19:00 | v2 | video (Reel) | relatable | cartoon | "You'll have the quote by the weekend." (Colin, landscaper) | IG (TikTok on 3 Jan 19:00) | scheduled |
+| 2027-01-03 19:00 | v2 | video (Reel) | relatable | cartoon | "You'll have the quote by the weekend." (Colin, landscaper) | IG+TikTok | scheduled (Instagram moved from 4 Jan) |
 | 2027-01-01 19:00 | v3 | video (Reel) | relatable | flat cartoon | How does a plumber charge £90 for one hour? | IG+TikTok | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
