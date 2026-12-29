@@ -59,6 +59,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-28 (added by William's Claude, Queezy project): William's videos v1 (Dave) and v2 (Colin) go on Instagram as Reels, with the AI label on. Files and captions are in `posts/2026-12-28/`. Not on Facebook, as Buffer has no AI label there.
 
+2026-12-29 (added by William's Claude, Queezy project): on TikTok, the comment button covered the end of the "Swipe" button on the first slide of the swipe stories. The button is moved left on the five still booked there (Baz, Tony, Shaz, Mick and Linda). The new first slides are `posts/2026-12-28/c20_tiktok_s1.jpg` to `c24_tiktok_s1.jpg`. Instagram's slides are unchanged.
+
 2026-12-28 (added by William's Claude, Queezy project): William's swipe stories now go on the Facebook Page too, from Will's Buffer, with their own Facebook captions (in `posts/2026-12-28/captions.md`). These are extra to the Tue, Thu and Sat posts, so the weekly run should leave them in place, count them towards the limit of 10 and not add reshare stories for them. UK times:
 
 | Date | ID | Channel | Status |
