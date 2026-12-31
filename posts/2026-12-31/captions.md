@@ -47,3 +47,21 @@ Send this to a Brian. Follow @get_queezy for more.
 📲 Search "Queezy" on the App Store · queezy.co.uk
 
 #BathroomFitter #PlumberLife #TilerLife #TradesmenOfInstagram #OnTheTools #TradeLifeUK #SoleTrader #TradesmanLife #Queezy
+
+## c15b: New year, less admin, in the new Instagram style (5 slides) · replaces c15 on Instagram, 2 Jan
+
+New year. Same trade. Less admin.
+
+Three changes worth making:
+
+1. Quote it on site, while the job's in front of you.
+2. Stop chasing "any news?". You can see when a customer has opened the quote, and you're told when they say yes or no.
+3. Keep every job in one calendar.
+
+Queezy gives you three free quotes a month, no card needed. Search "Queezy" on the App Store, or use it in your browser at queezy.co.uk.
+
+Which one would save you the most time? And send this to a mate who's still quoting at 9pm.
+
+People in the photos are AI-generated. The app screens are real.
+
+#TradesmenUK #OnTheTools #SelfEmployedUK #Sparky #Queezy
