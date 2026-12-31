@@ -43,12 +43,14 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-28 19:00 | c19 | carousel 7 | relatable (swipe story) | cartoon | Kev only said yes to one cup of tea (plumber) | IG | scheduled |
 | 2027-01-03 19:00 | c20 | carousel 7 | relatable (swipe story) | cartoon | New Year's resolution: clean the van (Baz, electrician) | IG | back to drafts 29 Dec (v3 instead) |
 | 2027-01-06 19:00 | c21 | carousel 7 | relatable (swipe story) | cartoon | The roofer said he'd be there at eight (Tony) | IG | scheduled |
-| 2027-01-08 19:00 | c22 | carousel 7 | relatable (swipe story) | cartoon | He just wants the walls white (Shaz, decorator) | IG | scheduled |
+| 2027-01-08 19:00 | c22 | carousel 7 | relatable (swipe story) | cartoon | He just wants the walls white (Shaz, decorator) | IG | back to drafts 31 Dec (v5 instead) |
 | 2027-01-11 19:00 | c23 | carousel 7 | relatable (swipe story) | cartoon | "Don't mind the dog. He's friendly." (Mick, carpenter) | IG | to be queued on Sun 10 Jan |
 | 2027-01-15 19:00 | c24 | carousel 7 | relatable (swipe story) | cartoon | Linda always measures twice (kitchen fitter) | IG | to be queued on Sun 10 Jan |
 | 2026-12-30 19:00 | v1 | video (Reel) | relatable | realistic AI | "You quoted £400." (Dave and his van full of paper) | IG+TikTok | scheduled |
 | 2027-01-03 19:00 | v2 | video (Reel) | relatable | cartoon | "You'll have the quote by the weekend." (Colin, landscaper) | IG+TikTok | scheduled (Instagram moved from 4 Jan) |
 | 2027-01-01 19:00 | v3 | video (Reel) | relatable | flat cartoon | How does a plumber charge £90 for one hour? | IG+TikTok | scheduled |
+| 2027-01-04 19:00 | v4 | video (Reel) | relatable | flat cartoon | How much does a free quote cost? (builder) | IG+TikTok | scheduled |
+| 2027-01-08 19:00 | v5 | video (Reel) | relatable | flat cartoon | How does a new bathroom cost £7,000? (Brian) | IG+TikTok | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 
@@ -63,6 +65,8 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 2026-12-29 (added by William's Claude, Queezy project): on TikTok, the comment button covered the end of the "Swipe" button on the first slide of the swipe stories. The button is moved left on the five still booked there (Baz, Tony, Shaz, Mick and Linda). The new first slides are `posts/2026-12-28/c20_tiktok_s1.jpg` to `c24_tiktok_s1.jpg`. Instagram's slides are unchanged.
 
 2026-12-29 (added by William's Claude, Queezy project): William is moving TikTok and Instagram from swipe stories to cartoon videos: three a week, Monday, Wednesday and Friday at 19:00, with no new swipe stories. v3 is the first and takes Baz's place on both. It goes out on 1 January because William chose that date, although section 5 of the playbook says no feed posts that day. Tony, Shaz, Mick and Linda keep their slots only until William approves the video replacing each one. Weekly run: leave Monday, Wednesday and Friday at 19:00 free on Instagram for these videos. Facebook is unchanged.
+
+2026-12-31 (added by William's Claude, Queezy project): William approved v4 and v5, so they take the 4 and 8 January slots on TikTok and Instagram. Tony's TikTok copy and both of Shaz's go back to drafts. Tony stays on Instagram on 6 January. Facebook is unchanged.
 
 2026-12-28 (added by William's Claude, Queezy project): William's swipe stories now go on the Facebook Page too, from Will's Buffer, with their own Facebook captions (in `posts/2026-12-28/captions.md`). These are extra to the Tue, Thu and Sat posts, so the weekly run should leave them in place, count them towards the limit of 10 and not add reshare stories for them. UK times:
 
@@ -103,7 +107,7 @@ Added so Instagram, Facebook and TikTok don't repeat each other. These go out on
 | 2026-12-28 19:00 | slides 7 | Kev only said yes to one cup of tea (plumber) | scheduled |
 | 2026-12-30 19:00 | video | "You quoted £400." (Dave) | scheduled |
 | 2027-01-01 19:00 | slides 7 | New Year's resolution: clean the van (Baz, electrician) | back to drafts 29 Dec (v3 instead) |
-| 2027-01-04 19:00 | slides 7 | The roofer said he'd be there at eight (Tony) | scheduled |
-| 2027-01-08 19:00 | slides 7 | He just wants the walls white (Shaz, decorator) | scheduled |
+| 2027-01-04 19:00 | slides 7 | The roofer said he'd be there at eight (Tony) | back to drafts 31 Dec (v4 instead) |
+| 2027-01-08 19:00 | slides 7 | He just wants the walls white (Shaz, decorator) | back to drafts 31 Dec (v5 instead) |
 | 2027-01-11 19:00 | slides 7 | "Don't mind the dog. He's friendly." (Mick, carpenter) | scheduled |
 | 2027-01-15 19:00 | slides 7 | Linda always measures twice (kitchen fitter) | scheduled |
