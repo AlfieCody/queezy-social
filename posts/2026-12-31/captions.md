@@ -86,3 +86,10 @@ Which one would save you the most time? Follow Queezy for more like this.
 
 £330 a day. Minted, right? 😎 Sparkies, is this about right? 👇
 #sparky #electrician #electricianuk #onthetools #tradelife
+
+## v7 · While you're here, could you just... · TikTok only, Wed 6 Jan 19:00
+
+"20 minutes, easy money" 😭 What's the worst "could you just" you've ever had? 👇
+#tradesman #plumberlife #uktrades #builderhumour
+
+Sound: AI voice made with Higgsfield (elevenlabs_v4, Plus plan) on 31 December 2026. The tune and effects were made in code.

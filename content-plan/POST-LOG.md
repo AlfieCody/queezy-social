@@ -54,6 +54,7 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-03 19:00 | v2 | video (Reel) | relatable | cartoon | "You'll have the quote by the weekend." (Colin, landscaper) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-01 19:00 | v3 | video (Reel) | relatable | flat cartoon | How does a plumber charge £90 for one hour? | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-04 19:00 | v4 | video (Reel) | relatable | flat cartoon | How much does a free quote cost? (builder) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
+| 2027-01-06 19:00 | v7 | video | relatable | 3D cartoon | While you're here, could you just... (Phil the plumber and Sue) | TikTok | scheduled |
 | 2027-01-08 19:00 | v5 | video (Reel) | relatable | flat cartoon | How does a new bathroom cost £7,000? (Brian) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-13 19:00 | v6 | video | relatable | flat cartoon | What does a sparky actually earn? | TikTok | scheduled |
 
