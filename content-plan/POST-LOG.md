@@ -55,6 +55,7 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-01 19:00 | v3 | video (Reel) | relatable | flat cartoon | How does a plumber charge £90 for one hour? | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-04 19:00 | v4 | video (Reel) | relatable | flat cartoon | How much does a free quote cost? (builder) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-08 19:00 | v5 | video (Reel) | relatable | flat cartoon | How does a new bathroom cost £7,000? (Brian) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
+| 2027-01-13 19:00 | v6 | video | relatable | flat cartoon | What does a sparky actually earn? | TikTok | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 

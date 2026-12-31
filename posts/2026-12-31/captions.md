@@ -81,3 +81,8 @@ Queezy gives you three free quotes a month, no card needed. Search "Queezy" on t
 Which one would save you the most time? Follow Queezy for more like this.
 
 #OnTheTools #TradesmenUK #Queezy
+
+## v6 · What does a sparky actually earn? · TikTok only, Wed 13 Jan 19:00
+
+£330 a day. Minted, right? 😎 Sparkies, is this about right? 👇
+#sparky #electrician #electricianuk #onthetools #tradelife
