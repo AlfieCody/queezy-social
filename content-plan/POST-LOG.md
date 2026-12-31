@@ -56,7 +56,9 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-04 19:00 | v4 | video (Reel) | relatable | flat cartoon | How much does a free quote cost? (builder) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
 | 2027-01-06 19:00 | v7 | video | relatable | 3D cartoon | While you're here, could you just... (Phil the plumber and Sue) | TikTok | scheduled |
 | 2027-01-08 19:00 | v5 | video (Reel) | relatable | flat cartoon | How does a new bathroom cost £7,000? (Brian) | TikTok | scheduled (Instagram copy back to drafts 31 Dec) |
+| 2027-01-11 19:00 | v8 | video | relatable | 3D cartoon | My mate said he'd do it for £50 (Jess the carpenter, Darren and Gary) | TikTok | scheduled |
 | 2027-01-13 19:00 | v6 | video | relatable | flat cartoon | What does a sparky actually earn? | TikTok | scheduled |
+| 2027-01-15 19:00 | v9 | video | relatable | 3D cartoon | Can you do it cheaper for cash? (Tel the kitchen fitter and Malcolm) | TikTok | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 
@@ -121,5 +123,5 @@ Added so Instagram, Facebook and TikTok don't repeat each other. These go out on
 | 2027-01-01 19:00 | slides 7 | New Year's resolution: clean the van (Baz, electrician) | back to drafts 29 Dec (v3 instead) |
 | 2027-01-04 19:00 | slides 7 | The roofer said he'd be there at eight (Tony) | back to drafts 31 Dec (v4 instead) |
 | 2027-01-08 19:00 | slides 7 | He just wants the walls white (Shaz, decorator) | back to drafts 31 Dec (v5 instead) |
-| 2027-01-11 19:00 | slides 7 | "Don't mind the dog. He's friendly." (Mick, carpenter) | scheduled |
-| 2027-01-15 19:00 | slides 7 | Linda always measures twice (kitchen fitter) | scheduled |
+| 2027-01-11 19:00 | slides 7 | "Don't mind the dog. He's friendly." (Mick, carpenter) | back to drafts 31 Dec (v8 instead) |
+| 2027-01-15 19:00 | slides 7 | Linda always measures twice (kitchen fitter) | back to drafts 31 Dec (v9 instead) |

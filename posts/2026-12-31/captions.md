@@ -93,3 +93,13 @@ Which one would save you the most time? Follow Queezy for more like this.
 #tradesman #plumberlife #uktrades #builderhumour
 
 Sound: AI voice made with Higgsfield (elevenlabs_v4, Plus plan) on 31 December 2026. The tune and effects were made in code.
+
+## v8 · My mate said he'd do it for £50 · TikTok only, Mon 11 Jan 19:00
+
+Good old Gary 😂 What's the worst bodge you've had to put right? 👇
+#carpenter #joiner #ukbuilders #onthetools #tradelife
+
+## v9 · Can you do it cheaper for cash? · TikTok only, Fri 15 Jan 19:00
+
+It's the same money, Malcolm 😂 What's the cheekiest discount you've been asked for? 👇
+#kitchenfitter #tradesman #ukbuilders #onthetools #tradelife
