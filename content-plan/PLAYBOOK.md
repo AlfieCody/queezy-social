@@ -192,3 +192,20 @@ William has chosen a new look for Instagram: **real job photos mixed with trade 
 - Real photos come first. The ones named `ai-...` are AI stand-ins. Any post using one needs `isAiGenerated: true` in `metadata.instagram` and "People in the photos are AI-generated" in the caption. Never present the person as a customer.
 - Buffer has no AI setting for Facebook, so don't send posts with AI photos there. Use a guide page or the old style on Facebook for that slot.
 - If a photo shows the app, the screen must be a real one from `assets/screens/`, placed onto the phone and never drawn by an AI tool.
+
+## Note from William's Claude (Queezy project, 31 December 2026): five Instagram posts a week
+
+From Monday 4 January 2027, Instagram gets **five feed posts a week, Monday to Friday at 19:00**. For Instagram this replaces the slots and "How often" column in the note above, "3 feed posts" in section 3, and the Tue, Thu, Sat slots in section 5.
+
+| Day | Post | Ask |
+|---|---|---|
+| Monday | Trade guide | Save this |
+| Tuesday | Queezy on site, or a Reel of the real app when there is one. This is the only promotional post of the week | Search Queezy on the App Store |
+| Wednesday | Trade guide | Send this to a mate who... |
+| Thursday | Real job photo with a useful tip in the slides | One easy question, or save this |
+| Friday | One easy question over a job photo; a single image is fine | Answer in the comments |
+
+- **Ideas for the first two weeks.** Mon 4: Before you leave the job. Tue 5: Tick the work while you're looking at it. Wed 6: The customer's gone quiet. Thu 7: What "just a skim" includes. Fri 8: Who's supplying the tiles? Mon 11: Quoting a bathroom. Tue 12: Quote ready before you leave the kitchen. Wed 13: Say this, not that. Thu 14: Extra sockets, clearly priced. Fri 15: Ever said "about £100" and regretted it? Check each against POST-LOG.md first.
+- **Buffer's limit of 10.** Five posts and their five reshare stories fill it exactly, so skip the standalone story on Instagram. If something else is already queued, drop reshare stories before feed posts.
+- **Quality first.** If a fifth post would be weak or a repeat, post four and say so in the summary.
+- **Facebook stays as it was:** up to three feed posts, Tue, Thu and Sat, leaving anything already queued. Use that week's guides there, and nothing with AI photos.
