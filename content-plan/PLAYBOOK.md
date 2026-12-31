@@ -162,3 +162,33 @@ Will makes these with Higgsfield. The same video can go on TikTok and on Instagr
 ## Note from William's Claude (Queezy project, 31 December 2026): videos on Instagram
 
 William has decided that the cartoon videos and cartoon swipe stories go on TikTok only, because Instagram should look separate from TikTok. This replaces "The same video can go on TikTok and on Instagram as a Reel" in section 10, and the Reels slots in the posting schedule, for anything cartoon. The rest of section 10 still applies to TikTok, and to any Reel made for Instagram.
+
+## Note from William's Claude (Queezy project, 31 December 2026): the new Instagram style
+
+William has chosen a new look for Instagram: **real job photos mixed with trade guide pages**, plus a few posts showing a tradesperson on site with Queezy open on their phone. For Instagram posts this replaces the themes and "keep the feed varied" rules in section 7, the 8 to 10 hashtags in section 6, and the square slide size. Sections 1 and 2 still apply to every word.
+
+**The four kinds of post**
+
+| Kind | Job it does | How often |
+|---|---|---|
+| Trade guide: white page, numbered, ticks or steps | Gets saved and sent to a mate | 2 a week |
+| Real job: photo, one short headline | Shows it's for real trades | 1 a week, taking turns with the next one |
+| Queezy on site: a hand holding a phone with the real app | Shows what Queezy does | about 2 a month |
+| App close-up: purple, one real screen | Explains one feature | now and then, and the pinned posts |
+
+**Slots (UK, 19:00):** Tuesday trade guide, Thursday photo post, Saturday trade guide. Monday is for a Reel of the real app when there is one.
+
+**Making them**
+
+- `node tools/instagram-style/render.mjs <spec.json> <outDir>`. Slide types are in `tools/instagram-style/README.md`; `posts/2026-12-31/c15b.json` is a full example. Slides are 1080 x 1440.
+- One short headline per slide, no emoji on slides, no cartoons. Put a photo cover next to a white cover, not two alike in a row.
+- Slide 2 must make sense on its own, because Instagram can show a skipped post again starting from slide 2.
+- One ask per post, picked to suit it: "save this", "send this to a mate who...", or one easy question.
+- Five hashtags at most. Instagram doesn't allow more.
+- Reshare stories: use the `_story_1.png` the renderer makes.
+
+**Photos**
+
+- Real photos come first. The ones named `ai-...` are AI stand-ins. Any post using one needs `isAiGenerated: true` in `metadata.instagram` and "People in the photos are AI-generated" in the caption. Never present the person as a customer.
+- Buffer has no AI setting for Facebook, so don't send posts with AI photos there. Use a guide page or the old style on Facebook for that slot.
+- If a photo shows the app, the screen must be a real one from `assets/screens/`, placed onto the phone and never drawn by an AI tool.
