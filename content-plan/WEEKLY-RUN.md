@@ -43,3 +43,14 @@ William has decided that Instagram should look separate from TikTok. On every ru
 - Don't make cartoon-style posts for Instagram.
 - Monday, Wednesday and Friday at 19:00 don't need to be kept free there for the TikTok videos.
 - Everything else in this file stays the same. New post styles for Instagram are being worked on, and will be added to the playbook once William has chosen them.
+
+## Note from William's Claude (Queezy project, 31 December 2026): five Instagram posts a week
+
+From the run on Sunday 3 January 2027, Instagram gets **five new feed posts a week, Monday to Friday at 19:00 UK**, in the new Instagram style. This replaces "up to 3 new feed posts" in step 5 and the Tuesday, Thursday and Saturday slots, for Instagram only.
+
+- **What to make:** follow the newest Instagram style note at the end of the playbook for the mix, the renderer and the rules on photos. If its days differ from these, use Monday to Friday.
+- **Order of work:** make and book all five feed posts first, then one reshare story for each, at 19:30 the same day. Five posts and five stories make 10, which is Buffer's limit for a channel, so count what is already scheduled first. If space is short, drop stories, never feed posts. Add a standalone story only if there is room.
+- **If a day already has an Instagram feed post,** keep it and count it as one of the five.
+- **Quality first:** five is the target. If a post can't be made well or truthfully, book fewer and say so in the summary.
+- **Facebook stays as it was:** up to three new posts, Tuesday, Thursday and Saturday at 19:00. Use posts from the week's Instagram five that have no AI photos (Buffer can't label those on Facebook), or the old style. So in step 11, the same post no longer has to go on both channels. Leave the swipe stories already booked there.
+- **TikTok is not part of this run.**
