@@ -29,7 +29,7 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-15 19:00 | c13 | carousel 8 | saveable tips | midnight | 5 things every quote needs | IG+FB | sent |
 | 2026-12-15 19:30 | c13-stories | story 4 | saveable tips | midnight | Does your last quote have all 5? | IG+FB | sent |
 | 2026-12-17 19:00 | c14 | carousel 5 | relatable | midnight | Quote in the van, not at the kitchen table | IG+FB | sent |
-| 2027-01-02 19:00 | c15 | carousel 5 | seasonal | midnight | New year, less admin (3 resolutions) | FB | scheduled (Instagram uses c15b instead) |
+| 2027-01-02 19:00 | c15 | carousel 5 | seasonal | midnight | New year, less admin (3 resolutions) | FB | not used (c15b on Instagram, c15c on Facebook) |
 | 2026-12-17 19:30 | c14-reshare | story 1 (reshare) | relatable | midnight | (c14 cover, no caption) | IG+FB | sent |
 | 2026-12-19 19:00 | c16 | carousel 6 | conversation | sky (+ink, violet) | A or B? Trade this-or-that, pick a side (brew / job vs day rate / deposit / radio) | IG+FB | sent |
 | 2026-12-19 19:30 | c16-reshare | story 1 (reshare) | conversation | sky | (c16 cover, no caption) | IG+FB | sent |
@@ -39,9 +39,11 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2026-12-29 19:00 | c18 | carousel 7 | product (1.3.0 launch) | violet (+sky, daylight, blueprint) | 1.3.0: Quoting just got easier (follow-ups, Navigate, jobs by room, switch trade, accept/decline email, no signal) | IG+FB | scheduled |
 | 2026-12-29 19:30 | c18-reshare | story 1 (reshare) | product | violet | (c18 cover, no caption) | IG+FB | scheduled |
 | 2026-12-30 12:30 | st2 | story 1 | conversation | sky | Quick question: when do you chase a quote? | IG+FB | scheduled |
-| 2027-01-02 19:30 | c15-reshare | story 1 (reshare) | seasonal | midnight | (c15 cover, no caption) | FB | scheduled (Instagram uses c15b instead) |
+| 2027-01-02 19:30 | c15-reshare | story 1 (reshare) | seasonal | midnight | (c15 cover, no caption) | FB | not used (c15b on Instagram, c15c on Facebook) |
 | 2027-01-02 19:00 | c15b | carousel 5 | seasonal | new Instagram style (photos) | New year. Same trade. Less admin. (3 changes) | IG | scheduled |
 | 2027-01-02 19:30 | c15b-reshare | story 1 (reshare) | seasonal | new Instagram style (photos) | (c15b cover, no caption) | IG | scheduled |
+| 2027-01-02 19:00 | c15c | carousel 5 | seasonal | new style (guide pages and app screens) | New year. Same trade. Less admin. (3 changes) | FB | scheduled |
+| 2027-01-02 19:30 | c15c-reshare | story 1 (reshare) | seasonal | new style | (c15c cover, no caption) | FB | scheduled |
 | 2026-12-28 19:00 | c19 | carousel 7 | relatable (swipe story) | cartoon | Kev only said yes to one cup of tea (plumber) | IG | scheduled |
 | 2027-01-03 19:00 | c20 | carousel 7 | relatable (swipe story) | cartoon | New Year's resolution: clean the van (Baz, electrician) | IG | back to drafts 29 Dec (v3 instead) |
 | 2027-01-06 19:00 | c21 | carousel 7 | relatable (swipe story) | cartoon | The roofer said he'd be there at eight (Tony) | IG | back to drafts 31 Dec (no cartoons on Instagram) |
@@ -74,16 +76,18 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 
 2026-12-31, new style (added by William's Claude, Queezy project): William has chosen a new look for Instagram (see the note at the end of the playbook). c15b, in `posts/2026-12-31/`, is the first post in it and replaces c15 and its story on Instagram on 2 January. Facebook keeps the old c15 and its story.
 
+2026-12-31, Facebook (added by William's Claude, Queezy project): William wants Facebook to match Instagram: the new style, no cartoons, five posts a week. The 28 December note below, about leaving the swipe stories in place on Facebook, no longer applies. Kev, Baz, Tony and Shaz are back in drafts there, not deleted, and Mick and Linda won't be queued. c15c is the New Year post for Facebook, with app screens instead of AI photos, because Buffer can't add the AI label on Facebook. TikTok is unchanged.
+
 2026-12-28 (added by William's Claude, Queezy project): William's swipe stories now go on the Facebook Page too, from Will's Buffer, with their own Facebook captions (in `posts/2026-12-28/captions.md`). These are extra to the Tue, Thu and Sat posts, so the weekly run should leave them in place, count them towards the limit of 10 and not add reshare stories for them. UK times:
 
 | Date | ID | Channel | Status |
 |---|---|---|---|
-| 2027-01-03 12:30 | c19 (Kev) | FB | scheduled |
-| 2027-01-04 19:00 | c20 (Baz) | FB | scheduled |
-| 2027-01-06 19:00 | c21 (Tony) | FB | scheduled |
-| 2027-01-08 19:00 | c22 (Shaz) | FB | scheduled |
-| 2027-01-11 19:00 | c23 (Mick) | FB | to be queued on Sun 10 Jan |
-| 2027-01-15 19:00 | c24 (Linda) | FB | to be queued on Sun 10 Jan |
+| 2027-01-03 12:30 | c19 (Kev) | FB | back to drafts 31 Dec (no cartoons on Facebook) |
+| 2027-01-04 19:00 | c20 (Baz) | FB | back to drafts 31 Dec (no cartoons on Facebook) |
+| 2027-01-06 19:00 | c21 (Tony) | FB | back to drafts 31 Dec (no cartoons on Facebook) |
+| 2027-01-08 19:00 | c22 (Shaz) | FB | back to drafts 31 Dec (no cartoons on Facebook) |
+| 2027-01-11 19:00 | c23 (Mick) | FB | not going out (no cartoons on Facebook, 31 Dec) |
+| 2027-01-15 19:00 | c24 (Linda) | FB | not going out (no cartoons on Facebook, 31 Dec) |
 
 2026-12-16: the app was redesigned (light by default). Slide 4 of c14 and c15 was re-made with the new screens and swapped in Buffer; everything else in those posts is unchanged.
 

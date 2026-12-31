@@ -65,3 +65,19 @@ Which one would save you the most time? And send this to a mate who's still quot
 People in the photos are AI-generated. The app screens are real.
 
 #TradesmenUK #OnTheTools #SelfEmployedUK #Sparky #Queezy
+
+## c15c: New year, less admin, Facebook version with no AI photos (5 slides) · replaces c15 on Facebook, 2 Jan
+
+New year. Same trade. Less admin.
+
+Three changes worth making:
+
+1. Quote it on site, while the job's in front of you.
+2. Stop chasing "any news?". You can see when a customer has opened the quote, and you're told when they say yes or no.
+3. Keep every job in one calendar.
+
+Queezy gives you three free quotes a month, no card needed. Search "Queezy" on the App Store, or use it in your browser at queezy.co.uk.
+
+Which one would save you the most time? Follow Queezy for more like this.
+
+#OnTheTools #TradesmenUK #Queezy

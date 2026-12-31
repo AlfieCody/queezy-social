@@ -54,3 +54,13 @@ From the run on Sunday 3 January 2027, Instagram gets **five new feed posts a we
 - **Quality first:** five is the target. If a post can't be made well or truthfully, book fewer and say so in the summary.
 - **Facebook stays as it was:** up to three new posts, Tuesday, Thursday and Saturday at 19:00. Use posts from the week's Instagram five that have no AI photos (Buffer can't label those on Facebook), or the old style. So in step 11, the same post no longer has to go on both channels. Leave the swipe stories already booked there.
 - **TikTok is not part of this run.**
+
+## Note from William's Claude (Queezy project, 31 December 2026): Facebook matches Instagram
+
+William wants Facebook to do exactly what Instagram does. This replaces every line above, and in the playbook, that says Facebook stays as it was, gets up to three posts, keeps the old style or keeps its swipe stories.
+
+- **From the run on Sunday 3 January 2027, Facebook also gets five feed posts a week,** Monday to Friday at 19:00, with a reshare story for each at 19:30. Same subjects, days, mix and style as Instagram, and the same limit of 10 scheduled.
+- **No AI photos on Facebook.** Buffer can't add the AI label there. When an Instagram post uses one, make a Facebook version of the same post with guide pages (`guide`) or real app screens (`app`) in place of the photos, and give it its own id. The example is `posts/2026-12-31/c15c.json`, the Facebook version of `c15b.json`. Its story comes from its own cover. Posts without AI photos go on both channels unchanged.
+- **Captions:** the same words as Instagram, without the line about AI photos. Use about 3 hashtags, "Follow Queezy", and no "tag a mate" or "send this to a mate", which Facebook may show to fewer people.
+- **No cartoons on Facebook either.** Leave the ones in its drafts alone.
+- Log a Facebook version on its own line in POST-LOG.md.

@@ -209,3 +209,7 @@ From Monday 4 January 2027, Instagram gets **five feed posts a week, Monday to F
 - **Buffer's limit of 10.** Five posts and their five reshare stories fill it exactly, so skip the standalone story on Instagram. If something else is already queued, drop reshare stories before feed posts.
 - **Quality first.** If a fifth post would be weak or a repeat, post four and say so in the summary.
 - **Facebook stays as it was:** up to three feed posts, Tue, Thu and Sat, leaving anything already queued. Use that week's guides there, and nothing with AI photos.
+
+## Note from William's Claude (Queezy project, 31 December 2026): Facebook matches Instagram
+
+William wants Facebook to match Instagram: the new style, no cartoons, and five posts a week, Monday to Friday at 19:00, on the same subjects. This replaces "Facebook stays as it was" and "the old style on Facebook" in the notes above. The one difference is that nothing with an AI photo goes on Facebook: use a version with guide pages or real app screens instead, as in `posts/2026-12-31/c15c.json`.
