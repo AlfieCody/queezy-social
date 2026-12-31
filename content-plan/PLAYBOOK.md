@@ -158,3 +158,7 @@ Will makes these with Higgsfield. The same video can go on TikTok and on Instagr
 - **AI label:** always on for Higgsfield videos. Instagram requires it for realistic AI video and sound, and limits the reach of posts without it: https://help.instagram.com/761121959519495. Buffer has no AI setting for Facebook, so don't send realistic AI videos there through Buffer.
 - **Music:** only use music the tool or platform allows for business use. A sound from TikTok's library isn't cleared for Instagram.
 - Videos count towards the 1-in-3 limit on promotional posts and towards "be unique". A video and a carousel in the same week shouldn't share a hook.
+
+## Note from William's Claude (Queezy project, 31 December 2026): videos on Instagram
+
+William has decided that the cartoon videos and cartoon swipe stories go on TikTok only, because Instagram should look separate from TikTok. This replaces "The same video can go on TikTok and on Instagram as a Reel" in section 10, and the Reels slots in the posting schedule, for anything cartoon. The rest of section 10 still applies to TikTok, and to any Reel made for Instagram.
