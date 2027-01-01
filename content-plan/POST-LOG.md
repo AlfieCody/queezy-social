@@ -59,6 +59,7 @@ Columns: date (UK) · id · type · pillar · theme · hook / headline · channe
 | 2027-01-11 19:00 | v8 | video | relatable | 3D cartoon | My mate said he'd do it for £50 (Jess the carpenter, Darren and Gary) | TikTok | scheduled |
 | 2027-01-13 19:00 | v6 | video | relatable | flat cartoon | What does a sparky actually earn? | TikTok | scheduled |
 | 2027-01-15 19:00 | v9 | video | relatable | 3D cartoon | Can you do it cheaper for cash? (Tel the kitchen fitter and Malcolm) | TikTok | scheduled |
+| 2027-01-02 19:00 | v10 | video | relatable | retro video game | Tradesman: the video game (van dodges paperwork, final boss is the Quote Pile) | TikTok | scheduled |
 
 2026-12-28: Instagram moved to Will's Buffer, which dropped the five Instagram posts marked "needs queuing again" above. Will's Claude queues them, then changes the status to `scheduled`. Facebook's copies are still in Alfie's Buffer and go out from there up to 2 January. After that, Facebook moves to Will's Buffer too.
 
